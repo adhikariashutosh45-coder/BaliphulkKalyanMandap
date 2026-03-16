@@ -1,0 +1,2711 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baliphul Kalyan Mandap & SreeMaa Offset - Wedding Venue & Printing Press</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Amatic+SC:wght@400;700&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'tribal-red': '#8B1A1A',
+                        'tribal-dark': '#5C1010',
+                        'tribal-deep': '#3D0A0A',
+                        'tribal-cream': '#FFF8F0',
+                        'tribal-brown': '#6B3A2A',
+                        'tribal-gold': '#D4A574',
+                        'tribal-warm': '#C4956A',
+                        'tribal-glow': '#FFE4C4',
+                    },
+                    fontFamily: {
+                        'cinzel': ['Cinzel Decorative', 'serif'],
+                        'cormorant': ['Cormorant Garamond', 'serif'],
+                        'amatic': ['Amatic SC', 'cursive'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Lenis Smooth Scroll */
+        html.lenis { height: auto; }
+        .lenis.lenis-smooth { scroll-behavior: auto; }
+        .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+        .lenis.lenis-stopped { overflow: hidden; }
+        .lenis.lenis-scrolling iframe { pointer-events: none; }
+
+        html {
+            scroll-behavior: auto;
+        }
+
+        /* Custom Cursor CSS */
+        .cursor-dot,
+        .cursor-outline {
+            position: fixed;
+            top: 0;
+            left: 0;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+            z-index: 9999;
+            pointer-events: none;
+        }
+
+        .cursor-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #D4A574;
+        }
+
+        .cursor-outline {
+            width: 40px;
+            height: 40px;
+            border: 1px solid rgba(212, 165, 116, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .cursor-outline::after {
+            content: '✦';
+            color: #D4A574;
+            font-size: 14px;
+            line-height: 1;
+            opacity: 0.5;
+        }
+
+        @media (pointer: coarse) {
+            html, body, a, button, input, textarea { cursor: auto !important; }
+            .cursor-dot, .cursor-outline { display: none !important; }
+        }
+
+        @media (pointer: fine) {
+            html, body, a, button, input, textarea, .cursor-pointer { cursor: none !important; }
+        }
+
+        body {
+            background-color: #8B1A1A;
+            overflow-x: hidden;
+        }
+
+        /* ═══════════════════════════════════════════════════════════════ */
+        /* GLOWING WARLI ART STYLES */
+        /* ═══════════════════════════════════════════════════════════════ */
+
+        .warli-glow {
+            filter: drop-shadow(0 0 8px rgba(255, 228, 196, 0.6)) drop-shadow(0 0 15px rgba(255, 228, 196, 0.4)) drop-shadow(0 0 25px rgba(255, 228, 196, 0.2));
+        }
+
+        .warli-glow-strong {
+            filter: drop-shadow(0 0 10px rgba(255, 228, 196, 0.8)) drop-shadow(0 0 20px rgba(255, 228, 196, 0.6)) drop-shadow(0 0 35px rgba(255, 228, 196, 0.4)) drop-shadow(0 0 50px rgba(212, 165, 116, 0.3));
+        }
+
+        .warli-glow-gold {
+            filter: drop-shadow(0 0 8px rgba(212, 165, 116, 0.8)) drop-shadow(0 0 18px rgba(212, 165, 116, 0.5)) drop-shadow(0 0 30px rgba(212, 165, 116, 0.3));
+        }
+
+        .warli-pulse-glow {
+            animation: warliPulseGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes warliPulseGlow {
+
+            0%,
+            100% {
+                filter: drop-shadow(0 0 8px rgba(255, 228, 196, 0.5)) drop-shadow(0 0 15px rgba(255, 228, 196, 0.3));
+                opacity: 0.7;
+            }
+
+            50% {
+                filter: drop-shadow(0 0 15px rgba(255, 228, 196, 0.9)) drop-shadow(0 0 30px rgba(255, 228, 196, 0.6)) drop-shadow(0 0 45px rgba(255, 228, 196, 0.4));
+                opacity: 1;
+            }
+        }
+
+        .warli-shimmer {
+            animation: warliShimmer 4s ease-in-out infinite;
+        }
+
+        @keyframes warliShimmer {
+
+            0%,
+            100% {
+                opacity: 0.6;
+            }
+
+            50% {
+                opacity: 1;
+                filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+            }
+        }
+
+        /* Hero Animation */
+        .hero-title {
+            animation: fadeInOutLoop 6s ease-in-out infinite;
+            text-shadow: 0 0 30px rgba(212, 165, 116, 0.5),
+                0 0 60px rgba(212, 165, 116, 0.3);
+        }
+
+        @keyframes fadeInOutLoop {
+            0% {
+                opacity: 0;
+                transform: translateY(20px) scale(0.95);
+            }
+
+            20% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+
+            70% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+
+            90% {
+                opacity: 0;
+                transform: translateY(-10px) scale(1.02);
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(20px) scale(0.95);
+            }
+        }
+
+        /* Floating Animation */
+        .float-gentle {
+            animation: floatGentle 6s ease-in-out infinite;
+        }
+
+        .float-gentle-delay {
+            animation: floatGentle 7s ease-in-out 1s infinite;
+        }
+
+        .float-gentle-delay2 {
+            animation: floatGentle 8s ease-in-out 2s infinite;
+        }
+
+        @keyframes floatGentle {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        /* Rotating Sun with Glow */
+        .rotate-slow {
+            animation: rotateSlow 30s linear infinite;
+        }
+
+        @keyframes rotateSlow {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .sun-glow {
+            animation: sunGlow 4s ease-in-out infinite;
+        }
+
+        @keyframes sunGlow {
+
+            0%,
+            100% {
+                filter: drop-shadow(0 0 15px rgba(255, 200, 100, 0.6)) drop-shadow(0 0 30px rgba(255, 180, 80, 0.4));
+            }
+
+            50% {
+                filter: drop-shadow(0 0 25px rgba(255, 220, 120, 0.9)) drop-shadow(0 0 50px rgba(255, 200, 100, 0.6));
+            }
+        }
+
+        /* Moon Glow */
+        .moon-glow {
+            animation: moonGlow 5s ease-in-out infinite;
+        }
+
+        @keyframes moonGlow {
+
+            0%,
+            100% {
+                filter: drop-shadow(0 0 10px rgba(200, 220, 255, 0.5));
+            }
+
+            50% {
+                filter: drop-shadow(0 0 20px rgba(220, 240, 255, 0.8)) drop-shadow(0 0 40px rgba(200, 220, 255, 0.5));
+            }
+        }
+
+        /* Gallery & Lightbox */
+        .gallery-item {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03);
+            z-index: 10;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox img {
+            max-width: 90%;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #3D0A0A;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #D4A574;
+            border-radius: 4px;
+        }
+
+        /* Quote marks */
+        .quote-mark {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 6rem;
+            line-height: 0;
+            color: rgba(255, 228, 196, 0.25);
+            text-shadow: 0 0 20px rgba(255, 228, 196, 0.3);
+        }
+
+        /* Nav */
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            width: 0;
+            height: 1px;
+            background: #D4A574;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+            box-shadow: 0 0 10px rgba(212, 165, 116, 0.5);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Decorative elements */
+        .diamond-pattern {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .diamond {
+            width: 8px;
+            height: 8px;
+            background: rgba(255, 228, 196, 0.5);
+            transform: rotate(45deg);
+            box-shadow: 0 0 10px rgba(255, 228, 196, 0.5);
+        }
+
+        .diamond.small {
+            width: 5px;
+            height: 5px;
+            background: rgba(255, 228, 196, 0.3);
+        }
+
+        /* Pulse animations */
+        .pulse-ring {
+            animation: pulseRing 2s ease-out infinite;
+        }
+
+        @keyframes pulseRing {
+            0% {
+                box-shadow: 0 0 0 0 rgba(212, 165, 116, 0.6);
+            }
+
+            70% {
+                box-shadow: 0 0 0 20px rgba(212, 165, 116, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(212, 165, 116, 0);
+            }
+        }
+
+        /* Tree sway */
+        .tree-sway {
+            transform-origin: bottom center;
+            animation: treeSway 4s ease-in-out infinite;
+        }
+
+        @keyframes treeSway {
+
+            0%,
+            100% {
+                transform: rotate(-1deg);
+            }
+
+            50% {
+                transform: rotate(1deg);
+            }
+        }
+
+        .tree-sway-delay {
+            animation: treeSway 5s ease-in-out 0.5s infinite;
+        }
+
+        /* Bird fly */
+        .bird-fly {
+            animation: birdFly 12s linear infinite;
+        }
+
+        @keyframes birdFly {
+            0% {
+                transform: translateX(-100px) translateY(0);
+            }
+
+            25% {
+                transform: translateX(25vw) translateY(-20px);
+            }
+
+            50% {
+                transform: translateX(50vw) translateY(5px);
+            }
+
+            75% {
+                transform: translateX(75vw) translateY(-15px);
+            }
+
+            100% {
+                transform: translateX(calc(100vw + 100px)) translateY(0);
+            }
+        }
+
+        .bird-fly-delay {
+            animation: birdFly 15s linear 3s infinite;
+        }
+
+        .bird-fly-delay2 {
+            animation: birdFly 18s linear 6s infinite;
+        }
+
+        /* Section divider */
+        .warli-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 20px 0;
+        }
+
+        .warli-divider .line {
+            width: 60px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255, 228, 196, 0.6), transparent);
+            box-shadow: 0 0 10px rgba(255, 228, 196, 0.3);
+        }
+
+        /* Peacock animation */
+        .peacock-dance {
+            animation: peacockDance 3s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+
+        @keyframes peacockDance {
+
+            0%,
+            100% {
+                transform: scaleX(1);
+            }
+
+            50% {
+                transform: scaleX(-1);
+            }
+        }
+
+        /* Offer badge */
+        .offer-badge {
+            animation: offerPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes offerPulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(212, 165, 116, 0.5),
+                    inset 0 0 20px rgba(212, 165, 116, 0.1);
+            }
+
+            50% {
+                transform: scale(1.02);
+                box-shadow: 0 0 30px 5px rgba(212, 165, 116, 0.4),
+                    inset 0 0 30px rgba(212, 165, 116, 0.2);
+            }
+        }
+
+        /* Special offer glow */
+        .special-offer-glow {
+            animation: specialOfferGlow 2s ease-in-out infinite;
+        }
+
+        @keyframes specialOfferGlow {
+
+            0%,
+            100% {
+                text-shadow: 0 0 10px rgba(255, 228, 196, 0.5),
+                    0 0 20px rgba(212, 165, 116, 0.3);
+            }
+
+            50% {
+                text-shadow: 0 0 20px rgba(255, 228, 196, 0.9),
+                    0 0 40px rgba(212, 165, 116, 0.6),
+                    0 0 60px rgba(212, 165, 116, 0.4);
+            }
+        }
+
+        /* Card hover */
+        .service-card {
+            transition: all 0.4s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3),
+                0 0 30px rgba(212, 165, 116, 0.2);
+        }
+
+        /* Tarpa rotation */
+        .tarpa-rotate {
+            animation: tarpaRotate 20s linear infinite;
+        }
+
+        @keyframes tarpaRotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Image placeholder */
+        .image-placeholder {
+            background: linear-gradient(135deg, rgba(139, 26, 26, 0.8) 0%, rgba(107, 58, 42, 0.6) 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Venue image card */
+        .venue-image-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            transition: all 0.5s ease;
+        }
+
+        .venue-image-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4),
+                0 0 30px rgba(212, 165, 116, 0.2);
+        }
+
+        .venue-image-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .venue-image-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .venue-image-card .overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 20px;
+            background: linear-gradient(to top, rgba(61, 10, 10, 0.95) 0%, rgba(61, 10, 10, 0.7) 50%, transparent 100%);
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+        }
+
+        .venue-image-card:hover .overlay {
+            transform: translateY(0);
+        }
+
+        /* Glowing text */
+        .glow-text {
+            text-shadow: 0 0 10px rgba(212, 165, 116, 0.6),
+                0 0 20px rgba(212, 165, 116, 0.4),
+                0 0 30px rgba(212, 165, 116, 0.2);
+        }
+
+        .glow-text-strong {
+            text-shadow: 0 0 15px rgba(255, 228, 196, 0.8),
+                0 0 30px rgba(212, 165, 116, 0.6),
+                0 0 45px rgba(212, 165, 116, 0.4);
+        }
+
+        /* Star glow */
+        .star-glow {
+            animation: starGlow 2s ease-in-out infinite;
+        }
+
+        @keyframes starGlow {
+
+            0%,
+            100% {
+                opacity: 0.3;
+            }
+
+            50% {
+                opacity: 1;
+            }
+        }
+
+        /* Firefly effect */
+        .firefly {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: rgba(255, 228, 196, 0.8);
+            border-radius: 50%;
+            animation: fireflyFloat 8s ease-in-out infinite;
+            box-shadow: 0 0 10px rgba(255, 228, 196, 0.8),
+                0 0 20px rgba(255, 228, 196, 0.5);
+        }
+
+        @keyframes fireflyFloat {
+
+            0%,
+            100% {
+                transform: translate(0, 0) scale(1);
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 1;
+            }
+
+            50% {
+                transform: translate(100px, -50px) scale(1.5);
+                opacity: 0.8;
+            }
+
+            90% {
+                opacity: 1;
+            }
+        }
+
+        .firefly:nth-child(2) {
+            animation-delay: 1s;
+            left: 20%;
+            top: 30%;
+        }
+
+        .firefly:nth-child(3) {
+            animation-delay: 2s;
+            left: 70%;
+            top: 40%;
+        }
+
+        .firefly:nth-child(4) {
+            animation-delay: 3s;
+            left: 40%;
+            top: 60%;
+        }
+
+        .firefly:nth-child(5) {
+            animation-delay: 4s;
+            left: 80%;
+            top: 20%;
+        }
+
+        /* Glow border */
+        .glow-border {
+            box-shadow: inset 0 0 20px rgba(255, 228, 196, 0.1),
+                0 0 30px rgba(212, 165, 116, 0.15);
+        }
+
+        /* SreeMaa Offset brand */
+        .brand-name {
+            background: linear-gradient(135deg, #D4A574 0%, #FFE4C4 50%, #D4A574 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: brandShine 3s ease-in-out infinite;
+        }
+
+        @keyframes brandShine {
+
+            0%,
+            100% {
+                filter: drop-shadow(0 0 10px rgba(212, 165, 116, 0.5));
+            }
+
+            50% {
+                filter: drop-shadow(0 0 25px rgba(255, 228, 196, 0.8));
+            }
+        }
+
+        /* Print sample hover */
+        .print-sample {
+            transition: all 0.4s ease;
+        }
+
+        .print-sample:hover {
+            transform: rotate(-2deg) scale(1.05);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3),
+                0 0 20px rgba(212, 165, 116, 0.2);
+        }
+
+        /* Discount badge bounce */
+        .discount-bounce {
+            animation: discountBounce 2s ease-in-out infinite;
+        }
+
+        @keyframes discountBounce {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        /* Procession glow */
+        .procession-glow {
+            animation: processionGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes processionGlow {
+
+            0%,
+            100% {
+                opacity: 0.3;
+            }
+
+            50% {
+                opacity: 0.6;
+                filter: drop-shadow(0 0 10px rgba(255, 228, 196, 0.5));
+            }
+        }
+    </style>
+</head>
+
+<body class="font-cormorant text-tribal-cream">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Fireflies Effect -->
+    <div class="fixed inset-0 pointer-events-none z-40 overflow-hidden">
+        <div class="firefly" style="left: 10%; top: 20%;"></div>
+        <div class="firefly" style="left: 25%; top: 35%;"></div>
+        <div class="firefly" style="left: 75%; top: 45%;"></div>
+        <div class="firefly" style="left: 60%; top: 25%;"></div>
+        <div class="firefly" style="left: 85%; top: 55%;"></div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-4"
+        style="background: transparent;">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center" aria-label="Main Navigation">
+            <a href="#hero" class="font-cinzel text-lg sm:text-xl text-tribal-cream tracking-wider glow-text p-2 -ml-2">
+                <span class="text-tribal-gold">✦</span> Baliphul
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm tracking-widest uppercase">
+                <a href="#hero" class="nav-link text-tribal-cream/80 hover:text-tribal-gold transition-colors py-2">Home</a>
+                <a href="#about"
+                    class="nav-link text-tribal-cream/80 hover:text-tribal-gold transition-colors py-2">Venue</a>
+                <a href="#venue-gallery"
+                    class="nav-link text-tribal-cream/80 hover:text-tribal-gold transition-colors py-2">Photos</a>
+                <a href="#printing"
+                    class="nav-link text-tribal-cream/80 hover:text-tribal-gold transition-colors py-2">SreeMaa Offset</a>
+                <a href="#quotes"
+                    class="nav-link text-tribal-cream/80 hover:text-tribal-gold transition-colors py-2">Moments</a>
+                <a href="#guestbook"
+                    class="nav-link text-tribal-cream/80 hover:text-tribal-gold transition-colors py-2">Guestbook</a>
+                <a href="#contact"
+                    class="nav-link text-tribal-cream/80 hover:text-tribal-gold transition-colors py-2">Contact</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-tribal-cream p-2 -mr-2" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                        d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden overflow-hidden transition-all duration-400 ease-in-out max-h-0 opacity-0 px-4">
+            <div
+                class="flex flex-col space-y-1 text-center text-sm tracking-widest uppercase bg-tribal-deep/95 rounded-lg p-4 glow-border mt-3 shadow-2xl">
+                <a href="#hero" class="text-tribal-cream/80 hover:text-tribal-gold transition-colors py-3">Home</a>
+                <a href="#about" class="text-tribal-cream/80 hover:text-tribal-gold transition-colors py-3">Venue</a>
+                <a href="#venue-gallery"
+                    class="text-tribal-cream/80 hover:text-tribal-gold transition-colors py-3">Photos</a>
+                <a href="#printing" class="text-tribal-cream/80 hover:text-tribal-gold transition-colors py-3">SreeMaa
+                    Offset</a>
+                <a href="#quotes" class="text-tribal-cream/80 hover:text-tribal-gold transition-colors py-3">Moments</a>
+                <a href="#guestbook" class="text-tribal-cream/80 hover:text-tribal-gold transition-colors py-3">Guestbook</a>
+                <a href="#contact"
+                    class="text-tribal-cream/80 hover:text-tribal-gold transition-colors py-3">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-[100dvh] flex items-center justify-center overflow-hidden bg-tribal-red">
+
+        <!-- Background Warli Art Pattern - GLOWING -->
+        <div class="absolute inset-0">
+            <svg class="w-full h-full warli-glow" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+                <rect x="30" y="30" width="1140" height="740" fill="none" stroke="rgba(255,240,220,0.25)"
+                    stroke-width="2" />
+                <rect x="40" y="40" width="1120" height="720" fill="none" stroke="rgba(255,240,220,0.15)"
+                    stroke-width="1" />
+
+                <!-- Corner decorations -->
+                <g class="warli-pulse-glow">
+                    <g transform="translate(50,50)">
+                        <polygon points="0,0 25,0 0,25" fill="rgba(255,240,220,0.2)" stroke="rgba(255,240,220,0.4)"
+                            stroke-width="1" />
+                    </g>
+                    <g transform="translate(1125,50)">
+                        <polygon points="0,0 25,0 25,25" fill="rgba(255,240,220,0.2)" stroke="rgba(255,240,220,0.4)"
+                            stroke-width="1" />
+                    </g>
+                    <g transform="translate(50,725)">
+                        <polygon points="0,0 25,0 0,-25" fill="rgba(255,240,220,0.2)" stroke="rgba(255,240,220,0.4)"
+                            stroke-width="1" />
+                    </g>
+                    <g transform="translate(1125,725)">
+                        <polygon points="0,0 25,0 25,-25" fill="rgba(255,240,220,0.2)" stroke="rgba(255,240,220,0.4)"
+                            stroke-width="1" />
+                    </g>
+                </g>
+            </svg>
+        </div>
+
+        <!-- Flying Birds - GLOWING -->
+        <div class="absolute top-20 left-0 bird-fly warli-glow">
+            <svg width="50" height="25" viewBox="0 0 40 20">
+                <path d="M0,15 Q10,5 20,10 Q30,5 40,15" fill="none" stroke="rgba(255,240,220,0.8)" stroke-width="2" />
+            </svg>
+        </div>
+        <div class="absolute top-32 left-0 bird-fly-delay warli-glow">
+            <svg width="40" height="20" viewBox="0 0 40 20">
+                <path d="M0,15 Q10,5 20,10 Q30,5 40,15" fill="none" stroke="rgba(255,240,220,0.7)" stroke-width="2" />
+            </svg>
+        </div>
+        <div class="absolute top-40 left-0 bird-fly-delay2 warli-glow">
+            <svg width="45" height="22" viewBox="0 0 40 20">
+                <path d="M0,15 Q10,5 20,10 Q30,5 40,15" fill="none" stroke="rgba(255,240,220,0.75)" stroke-width="2" />
+            </svg>
+        </div>
+
+        <!-- Warli Tree Left - BRIGHT GLOWING -->
+        <div class="absolute bottom-10 left-10 sm:left-20 tree-sway warli-glow-strong">
+            <svg width="120" height="220" viewBox="0 0 100 200">
+                <line x1="50" y1="200" x2="50" y2="80" stroke="rgba(255,240,220,0.9)" stroke-width="3" />
+                <circle cx="50" cy="60" r="30" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.8)"
+                    stroke-width="2" />
+                <circle cx="50" cy="60" r="20" fill="none" stroke="rgba(255,240,220,0.6)" stroke-width="1.5" />
+                <circle cx="35" cy="45" r="12" fill="rgba(255,240,220,0.08)" stroke="rgba(255,240,220,0.7)"
+                    stroke-width="1.5" />
+                <circle cx="65" cy="45" r="12" fill="rgba(255,240,220,0.08)" stroke="rgba(255,240,220,0.7)"
+                    stroke-width="1.5" />
+                <circle cx="50" cy="35" r="10" fill="rgba(255,240,220,0.08)" stroke="rgba(255,240,220,0.7)"
+                    stroke-width="1.5" />
+                <!-- Glowing fruits -->
+                <circle cx="40" cy="55" r="3" fill="rgba(255,240,220,0.9)" class="star-glow" />
+                <circle cx="60" cy="50" r="3" fill="rgba(255,240,220,0.9)" class="star-glow"
+                    style="animation-delay: 0.5s;" />
+                <circle cx="50" cy="45" r="3" fill="rgba(255,240,220,0.9)" class="star-glow"
+                    style="animation-delay: 1s;" />
+            </svg>
+        </div>
+
+        <!-- Warli Tree Right - BRIGHT GLOWING -->
+        <div class="absolute bottom-10 right-10 sm:right-20 tree-sway-delay warli-glow-strong">
+            <svg width="110" height="200" viewBox="0 0 100 180">
+                <line x1="50" y1="180" x2="50" y2="70" stroke="rgba(255,240,220,0.9)" stroke-width="3" />
+                <circle cx="50" cy="50" r="28" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.8)"
+                    stroke-width="2" />
+                <circle cx="50" cy="50" r="18" fill="none" stroke="rgba(255,240,220,0.6)" stroke-width="1.5" />
+                <circle cx="38" cy="38" r="10" fill="rgba(255,240,220,0.08)" stroke="rgba(255,240,220,0.7)"
+                    stroke-width="1.5" />
+                <circle cx="62" cy="38" r="10" fill="rgba(255,240,220,0.08)" stroke="rgba(255,240,220,0.7)"
+                    stroke-width="1.5" />
+                <circle cx="42" cy="55" r="2.5" fill="rgba(255,240,220,0.9)" class="star-glow" />
+                <circle cx="58" cy="48" r="2.5" fill="rgba(255,240,220,0.9)" class="star-glow"
+                    style="animation-delay: 0.7s;" />
+            </svg>
+        </div>
+
+        <!-- Dancing couple - BRIGHT GLOWING -->
+        <div
+            class="absolute bottom-24 left-1/2 transform -translate-x-1/2 float-gentle hidden sm:block warli-glow-strong warli-pulse-glow">
+            <svg width="220" height="130" viewBox="0 0 200 120">
+                <!-- Figure 1 - Male -->
+                <g transform="translate(70,10)">
+                    <circle cx="15" cy="10" r="9" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="2" />
+                    <polygon points="15,19 -2,65 32,65" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="2" />
+                    <line x1="-2" y1="48" x2="-15" y2="32" stroke="rgba(255,240,220,0.9)" stroke-width="2" />
+                    <line x1="32" y1="48" x2="50" y2="38" stroke="rgba(255,240,220,0.9)" stroke-width="2" />
+                    <line x1="6" y1="65" x2="-2" y2="95" stroke="rgba(255,240,220,0.9)" stroke-width="2" />
+                    <line x1="24" y1="65" x2="32" y2="95" stroke="rgba(255,240,220,0.9)" stroke-width="2" />
+                </g>
+                <!-- Figure 2 - Female -->
+                <g transform="translate(110,10)">
+                    <circle cx="15" cy="10" r="9" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="2" />
+                    <polygon points="15,19 -5,70 35,70" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="2" />
+                    <line x1="-5" y1="48" x2="-20" y2="38" stroke="rgba(255,240,220,0.9)" stroke-width="2" />
+                    <line x1="35" y1="48" x2="45" y2="32" stroke="rgba(255,240,220,0.9)" stroke-width="2" />
+                    <line x1="3" y1="70" x2="-3" y2="95" stroke="rgba(255,240,220,0.9)" stroke-width="2" />
+                    <line x1="27" y1="70" x2="33" y2="95" stroke="rgba(255,240,220,0.9)" stroke-width="2" />
+                </g>
+            </svg>
+        </div>
+
+        <!-- Sun decoration - GLOWING -->
+        <div class="absolute top-24 right-20 sm:right-40 rotate-slow sun-glow">
+            <svg width="100" height="100" viewBox="0 0 80 80">
+                <circle cx="40" cy="40" r="16" fill="rgba(255,220,150,0.2)" stroke="rgba(255,220,150,0.9)"
+                    stroke-width="2" />
+                <circle cx="40" cy="40" r="10" fill="rgba(255,220,150,0.3)" />
+                <line x1="40" y1="3" x2="40" y2="18" stroke="rgba(255,220,150,0.8)" stroke-width="2" />
+                <line x1="40" y1="62" x2="40" y2="77" stroke="rgba(255,220,150,0.8)" stroke-width="2" />
+                <line x1="3" y1="40" x2="18" y2="40" stroke="rgba(255,220,150,0.8)" stroke-width="2" />
+                <line x1="62" y1="40" x2="77" y2="40" stroke="rgba(255,220,150,0.8)" stroke-width="2" />
+                <line x1="13" y1="13" x2="24" y2="24" stroke="rgba(255,220,150,0.7)" stroke-width="1.5" />
+                <line x1="56" y1="56" x2="67" y2="67" stroke="rgba(255,220,150,0.7)" stroke-width="1.5" />
+            </svg>
+        </div>
+
+        <!-- Moon decoration - GLOWING -->
+        <div class="absolute top-32 left-20 sm:left-40 float-gentle-delay2 moon-glow">
+            <svg width="70" height="70" viewBox="0 0 60 60">
+                <path d="M30,5 A25,25 0 1,1 30,55 A18,18 0 1,0 30,5" fill="rgba(200,220,255,0.15)"
+                    stroke="rgba(220,240,255,0.9)" stroke-width="2" />
+                <circle cx="18" cy="22" r="2.5" fill="rgba(255,255,255,0.9)" class="star-glow" />
+                <circle cx="35" cy="35" r="2" fill="rgba(255,255,255,0.8)" class="star-glow"
+                    style="animation-delay: 0.8s;" />
+            </svg>
+        </div>
+
+        <!-- Peacock - GLOWING -->
+        <div class="absolute bottom-36 left-28 peacock-dance warli-glow-strong hidden lg:block">
+            <svg width="90" height="110" viewBox="0 0 80 100">
+                <ellipse cx="40" cy="70" rx="12" ry="20" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.9)"
+                    stroke-width="2" />
+                <path d="M40,50 Q35,35 40,20" fill="none" stroke="rgba(255,240,220,0.9)" stroke-width="2" />
+                <circle cx="40" cy="15" r="7" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.9)"
+                    stroke-width="2" />
+                <line x1="37" y1="8" x2="34" y2="0" stroke="rgba(255,240,220,0.8)" stroke-width="1.5" />
+                <line x1="40" y1="8" x2="40" y2="-2" stroke="rgba(255,240,220,0.8)" stroke-width="1.5" />
+                <line x1="43" y1="8" x2="46" y2="0" stroke="rgba(255,240,220,0.8)" stroke-width="1.5" />
+                <circle cx="34" cy="-1" r="2" fill="rgba(255,240,220,0.9)" class="star-glow" />
+                <circle cx="40" cy="-3" r="2" fill="rgba(255,240,220,0.9)" class="star-glow"
+                    style="animation-delay: 0.3s;" />
+                <circle cx="46" cy="-1" r="2" fill="rgba(255,240,220,0.9)" class="star-glow"
+                    style="animation-delay: 0.6s;" />
+                <!-- Tail feathers -->
+                <path d="M40,90 L8,38" stroke="rgba(255,240,220,0.7)" stroke-width="1.5" />
+                <path d="M40,90 L18,32" stroke="rgba(255,240,220,0.7)" stroke-width="1.5" />
+                <path d="M40,90 L28,28" stroke="rgba(255,240,220,0.7)" stroke-width="1.5" />
+                <path d="M40,90 L52,28" stroke="rgba(255,240,220,0.7)" stroke-width="1.5" />
+                <path d="M40,90 L62,32" stroke="rgba(255,240,220,0.7)" stroke-width="1.5" />
+                <path d="M40,90 L72,38" stroke="rgba(255,240,220,0.7)" stroke-width="1.5" />
+                <!-- Eye patterns -->
+                <circle cx="12" cy="40" r="5" fill="none" stroke="rgba(255,240,220,0.6)" stroke-width="1" />
+                <circle cx="12" cy="40" r="2" fill="rgba(255,240,220,0.8)" class="star-glow" />
+                <circle cx="68" cy="40" r="5" fill="none" stroke="rgba(255,240,220,0.6)" stroke-width="1" />
+                <circle cx="68" cy="40" r="2" fill="rgba(255,240,220,0.8)" class="star-glow"
+                    style="animation-delay: 1.2s;" />
+            </svg>
+        </div>
+
+        <!-- Main Hero Content -->
+        <div class="relative z-10 text-center px-4">
+            <!-- Decorative top element -->
+            <div class="mb-6 float-gentle warli-glow-gold">
+                <svg class="mx-auto" width="70" height="70" viewBox="0 0 60 60">
+                    <circle cx="30" cy="30" r="26" fill="none" stroke="rgba(212,165,116,0.7)" stroke-width="1.5" />
+                    <circle cx="30" cy="30" r="19" fill="none" stroke="rgba(212,165,116,0.5)" stroke-width="1" />
+                    <circle cx="30" cy="30" r="5" fill="rgba(212,165,116,0.6)" />
+                    <line x1="30" y1="1" x2="30" y2="10" stroke="rgba(212,165,116,0.5)" stroke-width="1.5" />
+                    <line x1="30" y1="50" x2="30" y2="59" stroke="rgba(212,165,116,0.5)" stroke-width="1.5" />
+                    <line x1="1" y1="30" x2="10" y2="30" stroke="rgba(212,165,116,0.5)" stroke-width="1.5" />
+                    <line x1="50" y1="30" x2="59" y2="30" stroke="rgba(212,165,116,0.5)" stroke-width="1.5" />
+                </svg>
+            </div>
+
+            <!-- Main Title -->
+            <h1
+                class="hero-title font-cinzel text-4xl sm:text-5xl md:text-7xl lg:text-8xl text-tribal-cream tracking-wider leading-tight">
+                <span
+                    class="block text-tribal-gold text-lg sm:text-xl md:text-2xl font-cormorant italic tracking-[0.3em] mb-4 glow-text">✦
+                    Welcome to ✦</span>
+                Baliphul
+                <span class="block mt-2">Kalyan Mandap</span>
+            </h1>
+
+            <!-- Decorative divider -->
+            <div class="warli-divider my-6">
+                <div class="line"></div>
+                <svg width="24" height="24" viewBox="0 0 20 20" class="warli-glow-gold">
+                    <rect x="5" y="5" width="10" height="10" transform="rotate(45 10 10)" fill="rgba(212,165,116,0.3)"
+                        stroke="rgba(212,165,116,0.8)" stroke-width="1.5" />
+                </svg>
+                <div class="line"></div>
+            </div>
+
+            <!-- Subtitle -->
+            <p id="hero-subtitle"
+                class="font-cormorant italic text-lg sm:text-xl md:text-2xl text-tribal-cream/80 max-w-2xl mx-auto tracking-wide leading-relaxed">
+                "Celebrate your wedding in the peaceful beauty of nature."
+            </p>
+
+            <!-- Services tagline -->
+            <div
+                class="mt-8 flex flex-wrap justify-center gap-4 text-sm text-tribal-gold/80 font-cormorant uppercase tracking-widest">
+                <span class="glow-text">Wedding Venue</span>
+                <span class="text-tribal-cream/40">•</span>
+                <span class="glow-text">SreeMaa Offset Printing</span>
+                <span class="text-tribal-cream/40">•</span>
+                <span class="glow-text">Traditional Setting</span>
+            </div>
+
+            <!-- Scroll indicator -->
+            <div class="mt-16 opacity-60 animate-bounce">
+                <svg class="mx-auto w-7 h-12 warli-glow" viewBox="0 0 24 40">
+                    <rect x="1" y="1" width="22" height="38" rx="11" fill="none" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="2" />
+                    <circle cx="12" cy="12" r="4" fill="rgba(255,240,220,0.9)">
+                        <animate attributeName="cy" from="12" to="28" dur="1.5s" repeatCount="indefinite" />
+                        <animate attributeName="opacity" from="1" to="0" dur="1.5s" repeatCount="indefinite" />
+                    </circle>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Gradient overlay at bottom -->
+        <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-tribal-dark to-transparent"></div>
+    </section>
+
+    <!-- Warli Village Scene Divider - GLOWING -->
+    <section class="relative py-6 bg-tribal-dark overflow-hidden">
+        <div class="procession-glow warli-glow">
+            <svg class="w-full" height="90" viewBox="0 0 1400 90" preserveAspectRatio="xMidYMid slice">
+                <line x1="0" y1="80" x2="1400" y2="80" stroke="rgba(255,240,220,0.4)" stroke-width="1.5" />
+
+                <!-- Woman with pot -->
+                <g transform="translate(80, 15)" class="warli-shimmer">
+                    <circle cx="15" cy="8" r="7" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="1.5" />
+                    <polygon points="15,15 4,45 26,45" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="1.5" />
+                    <line x1="7" y1="45" x2="4" y2="62" stroke="rgba(255,240,220,0.85)" stroke-width="1.5" />
+                    <line x1="23" y1="45" x2="26" y2="62" stroke="rgba(255,240,220,0.85)" stroke-width="1.5" />
+                    <ellipse cx="15" cy="2" rx="9" ry="4" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.2" />
+                </g>
+
+                <!-- Tree -->
+                <g transform="translate(180, 10)" class="warli-shimmer" style="animation-delay: 0.5s;">
+                    <line x1="22" y1="70" x2="22" y2="28" stroke="rgba(255,240,220,0.9)" stroke-width="2" />
+                    <circle cx="22" cy="16" r="14" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.85)"
+                        stroke-width="1.5" />
+                </g>
+
+                <!-- Drummer -->
+                <g transform="translate(280, 18)" class="warli-shimmer" style="animation-delay: 1s;">
+                    <circle cx="14" cy="8" r="6" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="1.5" />
+                    <polygon points="14,14 5,40 23,40" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="1.5" />
+                    <line x1="8" y1="40" x2="4" y2="58" stroke="rgba(255,240,220,0.85)" stroke-width="1.5" />
+                    <line x1="20" y1="40" x2="24" y2="58" stroke="rgba(255,240,220,0.85)" stroke-width="1.5" />
+                    <ellipse cx="32" cy="28" rx="8" ry="5" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.2" />
+                </g>
+
+                <!-- Dancing figures -->
+                <g transform="translate(400, 15)" class="warli-shimmer" style="animation-delay: 1.5s;">
+                    <circle cx="14" cy="8" r="6" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="1.5" />
+                    <polygon points="14,14 4,42 24,42" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="1.5" />
+                    <line x1="4" y1="28" x2="-8" y2="18" stroke="rgba(255,240,220,0.85)" stroke-width="1.5" />
+                    <line x1="24" y1="28" x2="36" y2="18" stroke="rgba(255,240,220,0.85)" stroke-width="1.5" />
+                    <line x1="7" y1="42" x2="3" y2="60" stroke="rgba(255,240,220,0.85)" stroke-width="1.5" />
+                    <line x1="21" y1="42" x2="25" y2="60" stroke="rgba(255,240,220,0.85)" stroke-width="1.5" />
+                </g>
+
+                <!-- Hut -->
+                <g transform="translate(550, 22)" class="warli-shimmer" style="animation-delay: 2s;">
+                    <polygon points="28,0 0,28 56,28" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="1.5" />
+                    <rect x="8" y="28" width="40" height="28" fill="rgba(255,240,220,0.08)"
+                        stroke="rgba(255,240,220,0.85)" stroke-width="1.5" />
+                    <rect x="20" y="36" width="16" height="20" fill="none" stroke="rgba(255,240,220,0.7)"
+                        stroke-width="1.2" />
+                </g>
+
+                <!-- Birds -->
+                <g transform="translate(700, 25)" class="warli-shimmer" style="animation-delay: 2.5s;">
+                    <path d="M0,12 Q10,2 20,10 Q30,2 40,12" fill="none" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="1.5" />
+                </g>
+
+                <!-- More figures -->
+                <g transform="translate(820, 15)" class="warli-shimmer" style="animation-delay: 3s;">
+                    <circle cx="14" cy="8" r="6" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="1.5" />
+                    <polygon points="14,14 4,42 24,42" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="1.5" />
+                    <line x1="7" y1="42" x2="3" y2="60" stroke="rgba(255,240,220,0.85)" stroke-width="1.5" />
+                    <line x1="21" y1="42" x2="25" y2="60" stroke="rgba(255,240,220,0.85)" stroke-width="1.5" />
+                </g>
+
+                <!-- Tree -->
+                <g transform="translate(980, 8)" class="warli-shimmer" style="animation-delay: 3.5s;">
+                    <line x1="28" y1="72" x2="28" y2="30" stroke="rgba(255,240,220,0.9)" stroke-width="2" />
+                    <circle cx="28" cy="18" r="16" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.85)"
+                        stroke-width="1.5" />
+                </g>
+
+                <!-- Peacock -->
+                <g transform="translate(1150, 28)" class="warli-shimmer" style="animation-delay: 4s;">
+                    <ellipse cx="22" cy="32" rx="10" ry="14" fill="rgba(255,240,220,0.12)"
+                        stroke="rgba(255,240,220,0.9)" stroke-width="1.5" />
+                    <path d="M22,20 Q19,12 23,6" fill="none" stroke="rgba(255,240,220,0.9)" stroke-width="1.5" />
+                    <circle cx="24" cy="4" r="5" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.9)"
+                        stroke-width="1.5" />
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About / Venue Info Section -->
+    <section id="about" class="relative py-20 sm:py-32 bg-tribal-dark overflow-hidden">
+        <!-- Background decorative elements - GLOWING -->
+        <div class="absolute top-10 left-10 warli-pulse-glow">
+            <svg width="130" height="130" viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,240,220,0.3)" stroke-width="1.5" />
+                <circle cx="60" cy="60" r="42" fill="none" stroke="rgba(255,240,220,0.25)" stroke-width="1.5" />
+                <circle cx="60" cy="60" r="32" fill="none" stroke="rgba(255,240,220,0.2)" stroke-width="1.5" />
+                <circle cx="60" cy="60" r="22" fill="none" stroke="rgba(255,240,220,0.15)" stroke-width="1.5" />
+                <circle cx="60" cy="60" r="12" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.3)"
+                    stroke-width="1.5" />
+            </svg>
+        </div>
+
+        <!-- Tarpa Dance Circle - GLOWING -->
+        <div class="absolute top-1/2 right-10 transform -translate-y-1/2 tarpa-rotate warli-glow hidden xl:block">
+            <svg width="220" height="220" viewBox="0 0 200 200">
+                <circle cx="100" cy="100" r="75" fill="none" stroke="rgba(255,240,220,0.2)" stroke-width="1"
+                    stroke-dasharray="6 6" />
+                <g transform="translate(100,25)">
+                    <circle cx="0" cy="0" r="6" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                    <polygon points="0,6 -6,22 6,22" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                </g>
+                <g transform="translate(160,55) rotate(45)">
+                    <circle cx="0" cy="0" r="6" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                    <polygon points="0,6 -6,22 6,22" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                </g>
+                <g transform="translate(175,100) rotate(90)">
+                    <circle cx="0" cy="0" r="6" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                    <polygon points="0,6 -6,22 6,22" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                </g>
+                <g transform="translate(160,145) rotate(135)">
+                    <circle cx="0" cy="0" r="6" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                    <polygon points="0,6 -6,22 6,22" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                </g>
+                <g transform="translate(100,175) rotate(180)">
+                    <circle cx="0" cy="0" r="6" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                    <polygon points="0,6 -6,22 6,22" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                </g>
+                <g transform="translate(40,145) rotate(225)">
+                    <circle cx="0" cy="0" r="6" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                    <polygon points="0,6 -6,22 6,22" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                </g>
+                <g transform="translate(25,100) rotate(270)">
+                    <circle cx="0" cy="0" r="6" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                    <polygon points="0,6 -6,22 6,22" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                </g>
+                <g transform="translate(40,55) rotate(315)">
+                    <circle cx="0" cy="0" r="6" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                    <polygon points="0,6 -6,22 6,22" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.8)"
+                        stroke-width="1.5" />
+                </g>
+                <!-- Center musician -->
+                <circle cx="100" cy="100" r="10" fill="rgba(255,240,220,0.2)" stroke="rgba(255,240,220,0.9)"
+                    stroke-width="1.5" />
+            </svg>
+        </div>
+
+        <!-- Palanquin/Doli Scene -->
+        <div class="absolute bottom-20 left-1/2 transform -translate-x-1/2 w-full max-w-4xl mx-auto opacity-30 pointer-events-none doli-scene hidden md:block z-0">
+            <svg viewBox="0 0 800 150" class="w-full warli-glow-gold">
+                <line x1="0" y1="130" x2="800" y2="130" stroke="rgba(212,165,116,0.6)" stroke-width="2" />
+                <g class="doli-group" transform="translate(100, 30)">
+                    <!-- Coolies (Carriers) Front -->
+                    <g transform="translate(150, 20)">
+                        <circle cx="15" cy="10" r="8" fill="rgba(212,165,116,0.2)" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <polygon points="15,18 0,55 30,55" fill="none" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="0" y1="55" x2="-10" y2="80" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="30" y1="55" x2="40" y2="80" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="15" y1="25" x2="-20" y2="15" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                    </g>
+                    <g transform="translate(200, 20)">
+                        <circle cx="15" cy="10" r="8" fill="rgba(212,165,116,0.2)" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <polygon points="15,18 0,55 30,55" fill="none" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="0" y1="55" x2="-10" y2="80" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="30" y1="55" x2="40" y2="80" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="15" y1="25" x2="-20" y2="15" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                    </g>
+                    <!-- Palanquin/Doli -->
+                    <g transform="translate(280, 0)">
+                        <line x1="-120" y1="35" x2="160" y2="35" stroke="rgba(212,165,116,0.9)" stroke-width="4"/>
+                        <rect x="-10" y="40" width="80" height="60" fill="rgba(212,165,116,0.1)" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <path d="M-20,40 Q30,10 80,40" fill="none" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="-15" y1="45" x2="75" y2="45" stroke="rgba(212,165,116,0.5)" stroke-width="1"/>
+                        <circle cx="30" cy="70" r="15" fill="none" stroke="rgba(212,165,116,0.5)" stroke-width="1"/>
+                        <circle cx="30" cy="70" r="8" fill="rgba(212,165,116,0.3)"/>
+                    </g>
+                    <!-- Coolies (Carriers) Back -->
+                    <g transform="translate(420, 20)">
+                        <circle cx="15" cy="10" r="8" fill="rgba(212,165,116,0.2)" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <polygon points="15,18 0,55 30,55" fill="none" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="0" y1="55" x2="-10" y2="80" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="30" y1="55" x2="40" y2="80" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="15" y1="25" x2="-20" y2="15" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                    </g>
+                    <g transform="translate(470, 20)">
+                        <circle cx="15" cy="10" r="8" fill="rgba(212,165,116,0.2)" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <polygon points="15,18 0,55 30,55" fill="none" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="0" y1="55" x2="-10" y2="80" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="30" y1="55" x2="40" y2="80" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                        <line x1="15" y1="25" x2="-20" y2="15" stroke="rgba(212,165,116,0.9)" stroke-width="2"/>
+                    </g>
+                </g>
+            </svg>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Section Title -->
+            <div class="text-center mb-16 fade-up">
+                <span class="font-amatic text-2xl sm:text-3xl text-tribal-gold tracking-[0.4em] uppercase glow-text">Our
+                    Venue</span>
+                <h2
+                    class="font-cinzel text-3xl sm:text-4xl md:text-5xl text-tribal-cream mt-4 tracking-wide glow-text-strong">
+                    A Sacred Space for Love
+                </h2>
+                <div class="warli-divider mt-6">
+                    <div class="line"></div>
+                    <div class="diamond"></div>
+                    <div class="diamond small"></div>
+                    <div class="diamond"></div>
+                    <div class="line"></div>
+                </div>
+            </div>
+
+            <!-- Info Cards -->
+            <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+                <!-- Location Card -->
+                <div
+                    class="fade-up bg-tribal-red/30 border border-white/15 rounded-xl p-8 sm:p-10 relative overflow-hidden group hover:bg-tribal-red/50 transition-all duration-500 glow-border">
+                    <div class="absolute top-4 right-4 warli-glow opacity-30">
+                        <svg width="45" height="45" viewBox="0 0 40 40">
+                            <path d="M0,0 L40,0 L40,40" fill="none" stroke="rgba(255,240,220,0.8)" stroke-width="1.5" />
+                        </svg>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 warli-glow-gold">
+                            <svg class="w-12 h-12 text-tribal-gold" viewBox="0 0 40 40" fill="none">
+                                <path d="M20,5 C12,5 6,12 6,19 C6,30 20,37 20,37 C20,37 34,30 34,19 C34,12 28,5 20,5Z"
+                                    stroke="currentColor" stroke-width="2" />
+                                <circle cx="20" cy="18" r="5" stroke="currentColor" stroke-width="2" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-cinzel text-xl sm:text-2xl text-tribal-gold mb-2 glow-text">Location</h3>
+                            <p class="font-cormorant text-xl sm:text-2xl text-tribal-cream/85 leading-relaxed">
+                                Ektaguda, Jeypore
+                            </p>
+                            <p class="font-cormorant text-base text-tribal-cream/55 mt-3 italic">
+                                Nestled in the serene countryside, surrounded by lush greenery and nature.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Card -->
+                <div
+                    class="fade-up bg-tribal-red/30 border border-white/15 rounded-xl p-8 sm:p-10 relative overflow-hidden group hover:bg-tribal-red/50 transition-all duration-500 glow-border">
+                    <div class="absolute top-4 right-4 warli-glow opacity-30">
+                        <svg width="45" height="45" viewBox="0 0 40 40">
+                            <path d="M0,0 L40,0 L40,40" fill="none" stroke="rgba(255,240,220,0.8)" stroke-width="1.5" />
+                        </svg>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 warli-glow-gold">
+                            <svg class="w-12 h-12 text-tribal-gold" viewBox="0 0 40 40" fill="none">
+                                <path
+                                    d="M8,6 L14,6 L17,14 L13,17 C15,22 18,25 23,27 L26,23 L34,26 L34,32 C34,33.5 32.5,35 31,35 C18,34 6,22 5,9 C5,7.5 6.5,6 8,6Z"
+                                    stroke="currentColor" stroke-width="2" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-cinzel text-xl sm:text-2xl text-tribal-gold mb-2 glow-text">Contact</h3>
+                            <a href="tel:9937665320"
+                                class="font-cormorant text-xl sm:text-2xl text-tribal-cream/85 hover:text-tribal-gold transition-colors">
+                                9937665320
+                            </a>
+                            <p class="font-cormorant text-base text-tribal-cream/55 mt-3 italic">
+                                Call us to plan your dream wedding in the heart of nature.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book Now Button -->
+            <div class="text-center mt-12 fade-up">
+                <a href="tel:9937665320"
+                    class="inline-block pulse-ring bg-tribal-gold/25 border-2 border-tribal-gold text-tribal-gold font-cinzel text-lg sm:text-xl tracking-[0.3em] uppercase px-10 sm:px-14 py-4 sm:py-5 rounded-full hover:bg-tribal-gold hover:text-tribal-dark transition-all duration-500 group glow-text">
+                    <span class="flex items-center space-x-3">
+                        <svg class="w-5 h-5 group-hover:animate-pulse" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
+                        <span>Call Now</span>
+                    </span>
+                </a>
+            </div>
+
+            <!-- Venue Description -->
+            <div class="mt-20 text-center max-w-3xl mx-auto fade-up">
+                <p class="font-cormorant text-lg sm:text-xl text-tribal-cream/65 leading-relaxed italic">
+                    Baliphul Kalyan Mandap is a wedding venue that embraces the beauty of tribal heritage and natural
+                    surroundings.
+                    Set amidst the peaceful landscapes of Jeypore, our venue offers a unique blend of traditional charm
+                    and
+                    modern comfort for your most special day.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Venue Photo Gallery Section -->
+    <section id="venue-gallery"
+        class="relative py-20 sm:py-32 bg-gradient-to-b from-tribal-dark to-tribal-red overflow-hidden">
+
+        <div class="absolute top-20 right-20 warli-pulse-glow hidden lg:block">
+            <svg width="100" height="100" viewBox="0 0 80 80">
+                <circle cx="40" cy="40" r="32" fill="none" stroke="rgba(255,240,220,0.4)" stroke-width="1.5" />
+                <circle cx="40" cy="40" r="22" fill="none" stroke="rgba(255,240,220,0.3)" stroke-width="1.5" />
+                <circle cx="40" cy="40" r="12" fill="none" stroke="rgba(255,240,220,0.4)" stroke-width="1.5" />
+                <circle cx="40" cy="40" r="5" fill="rgba(255,240,220,0.5)" />
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Title -->
+            <div class="text-center mb-16 fade-up">
+                <span class="font-amatic text-2xl sm:text-3xl text-tribal-gold tracking-[0.4em] uppercase glow-text">Our
+                    Space</span>
+                <h2
+                    class="font-cinzel text-3xl sm:text-4xl md:text-5xl text-tribal-cream mt-4 tracking-wide glow-text-strong">
+                    Venue Gallery
+                </h2>
+                <div class="warli-divider mt-6">
+                    <div class="line"></div>
+                    <div class="diamond"></div>
+                    <div class="diamond small"></div>
+                    <div class="diamond"></div>
+                    <div class="line"></div>
+                </div>
+                <p class="font-cormorant text-lg text-tribal-cream/65 mt-4 italic max-w-2xl mx-auto">
+                    Explore our beautiful wedding venue through these images
+                </p>
+            </div>
+
+            <!-- Main Featured Image -->
+            <div class="fade-up mb-8">
+                <div class="venue-image-card h-[300px] sm:h-[400px] md:h-[500px] border border-white/15 glow-border">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepr2-Ri28vdwjnt_tLO-h8Jz7ZjeDiIa6jFHdQvCmXrEeuYKtvfBJcO7y9lyZtHuXGLbHbSpqCSjhCPCB5v4GGg1mg-s6vCaXQIK-u3i8yBkIeFozZ0F76aLezv1fFoV5NVyJ8Vx4uyAmHd=s1360-w1360-h1020-rw" alt="Baliphul Kalyan Mandap - Main Venue View" loading="lazy"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-placeholder w-full h-full" style="display: none;">
+                        <svg class="w-24 h-24 warli-glow mb-4" viewBox="0 0 80 80">
+                            <polygon points="40,8 8,35 72,35" fill="rgba(255,240,220,0.1)"
+                                stroke="rgba(255,240,220,0.6)" stroke-width="2" />
+                            <rect x="15" y="35" width="50" height="35" fill="rgba(255,240,220,0.08)"
+                                stroke="rgba(255,240,220,0.6)" stroke-width="2" />
+                            <rect x="30" y="45" width="20" height="25" fill="none" stroke="rgba(255,240,220,0.5)"
+                                stroke-width="1.5" />
+                        </svg>
+                        <p class="font-cinzel text-tribal-gold text-xl glow-text">Main Venue View</p>
+                        <p class="font-cormorant text-tribal-cream/50 text-sm mt-2">Add image: images/venue-main.jpg</p>
+                    </div>
+                    <div class="overlay">
+                        <h3 class="font-cinzel text-xl text-tribal-gold glow-text">Main Venue</h3>
+                        <p class="font-cormorant text-tribal-cream/75 mt-1">Our beautiful wedding venue entrance</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <!-- Image 1 -->
+                <div class="fade-up venue-image-card h-[250px] sm:h-[350px] lg:col-span-2 border border-white/10 cursor-pointer glow-border"
+                    onclick="openLightbox(0)">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqtWPBhWgfH2F5CyETOGnqXXPRkN7oQRyYtKCcsovGi6wzt5DlnoDQ4twudtB416nvlr8uozFhbwU6zdKGYhEoBm-Lo90TAe5rY7ubgdiludkoJ5vey-N2uBW9H_48XAXyU2rlPMRvnw-A4=s1360-w1360-h1020-rw" alt="Wedding Mandap" loading="lazy"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-placeholder w-full h-full" style="display: none;">
+                        <svg class="w-18 h-18 warli-glow mb-3" viewBox="0 0 80 80">
+                            <polygon points="40,5 5,35 75,35" fill="rgba(255,240,220,0.1)"
+                                stroke="rgba(255,240,220,0.7)" stroke-width="2" />
+                            <rect x="15" y="35" width="50" height="35" fill="rgba(255,240,220,0.08)"
+                                stroke="rgba(255,240,220,0.7)" stroke-width="2" />
+                        </svg>
+                        <p class="font-cinzel text-tribal-gold glow-text">The Mandap</p>
+                    </div>
+                    <div class="overlay">
+                        <h3 class="font-cinzel text-lg text-tribal-gold glow-text">The Mandap</h3>
+                        <p class="font-cormorant text-tribal-cream/75 text-sm">Sacred wedding ceremony space</p>
+                    </div>
+                </div>
+
+                <!-- Image 2 -->
+                <div class="fade-up venue-image-card h-[250px] sm:h-[350px] lg:col-span-2 border border-white/10 cursor-pointer glow-border"
+                    onclick="openLightbox(1)" style="animation-delay: 0.1s;">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwep0Asur8CIlE0CcHRBvYXlyZbe_uB4phDW_IR3iBWtSshotNayrRw8DpeNnh3x4srxsbybYbZtkgu_O-_gl-GdSP4vp43IIxpvCfsgZZfrG2uKmSZ5fXELduFnnyQFD6-uJwckkfVrphtA=s1360-w1360-h1020-rw" alt="Venue Garden" loading="lazy"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-placeholder w-full h-full" style="display: none;">
+                        <svg class="w-18 h-18 warli-glow mb-3" viewBox="0 0 80 80">
+                            <line x1="20" y1="70" x2="20" y2="30" stroke="rgba(255,240,220,0.8)" stroke-width="2" />
+                            <circle cx="20" cy="20" r="14" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.7)"
+                                stroke-width="1.5" />
+                            <line x1="50" y1="70" x2="50" y2="35" stroke="rgba(255,240,220,0.8)" stroke-width="2" />
+                            <circle cx="50" cy="25" r="12" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.7)"
+                                stroke-width="1.5" />
+                        </svg>
+                        <p class="font-cinzel text-tribal-gold glow-text">Garden Area</p>
+                    </div>
+                    <div class="overlay">
+                        <h3 class="font-cinzel text-lg text-tribal-gold glow-text">Garden Area</h3>
+                        <p class="font-cormorant text-tribal-cream/75 text-sm">Lush green surroundings</p>
+                    </div>
+                </div>
+
+                <!-- Image 3 -->
+                <div class="fade-up venue-image-card h-[250px] sm:h-[350px] lg:col-span-2 border border-white/10 cursor-pointer glow-border"
+                    onclick="openLightbox(2)" style="animation-delay: 0.2s;">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwep7CvtW5i-NQp8ynZfcR18C0VGDaR3TeM7o55UX2eFNOWPa57eZvuak9SBt9qiGUqraAXcHHLaNXbryD-mQMUKOJ3bHkqR_1e_cj8oQHs63VJtFSx9_u2wsF-R1Ab8RrjtdM8rJWcu3DuQ=s1360-w1360-h1020-rw" alt="Main Hall" loading="lazy"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-placeholder w-full h-full" style="display: none;">
+                        <svg class="w-18 h-18 warli-glow mb-3" viewBox="0 0 80 80">
+                            <rect x="10" y="25" width="60" height="45" fill="rgba(255,240,220,0.08)"
+                                stroke="rgba(255,240,220,0.7)" stroke-width="1.5" />
+                            <line x1="10" y1="25" x2="40" y2="10" stroke="rgba(255,240,220,0.7)" stroke-width="1.5" />
+                            <line x1="70" y1="25" x2="40" y2="10" stroke="rgba(255,240,220,0.7)" stroke-width="1.5" />
+                        </svg>
+                        <p class="font-cinzel text-tribal-gold glow-text">Main Hall</p>
+                    </div>
+                    <div class="overlay">
+                        <h3 class="font-cinzel text-lg text-tribal-gold glow-text">Main Hall</h3>
+                        <p class="font-cormorant text-tribal-cream/75 text-sm">Spacious celebration hall</p>
+                    </div>
+                </div>
+
+                <!-- Image 4 -->
+                <div class="fade-up venue-image-card h-[250px] sm:h-[350px] lg:col-span-2 border border-white/10 cursor-pointer glow-border"
+                    onclick="openLightbox(3)" style="animation-delay: 0.3s;">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepD-AGbNpSByaAtbJAziS_kakdA5Vi4wPLLWK2PSHqg9c6GYzmaV8BYljOoHIXUg0OfCf-p5XUMeymTmnASWgBsq9WM1vK4ajK1LYnzaRtYP_9D5GuAIwyonaEat4HUhJ3EL1IcNhfn0PZV=s1360-w1360-h1020-rw" alt="Beautiful Celebration" loading="lazy"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-placeholder w-full h-full" style="display: none;">
+                        <svg class="w-18 h-18 warli-glow mb-3" viewBox="0 0 80 80">
+                            <circle cx="40" cy="40" r="30" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.7)" stroke-width="2" />
+                            <path d="M40,20 L40,60 M20,40 L60,40" stroke="rgba(255,240,220,0.5)" stroke-width="1" />
+                        </svg>
+                        <p class="font-cinzel text-tribal-gold glow-text">Beautiful Moments</p>
+                    </div>
+                    <div class="overlay">
+                        <h3 class="font-cinzel text-lg text-tribal-gold glow-text">Celebration</h3>
+                        <p class="font-cormorant text-tribal-cream/75 text-sm">Making memories</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox for Images -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()" aria-label="Image Gallery Lightbox" role="dialog" aria-modal="true">
+        <button class="absolute top-6 right-6 text-white text-3xl z-10 hover:text-tribal-gold transition-colors p-2"
+            onclick="closeLightbox()" aria-label="Close Lightbox">
+            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <div class="max-w-6xl w-full p-4 text-center" onclick="event.stopPropagation()">
+            <img id="lightbox-image" src="" alt="Venue Image" class="mx-auto" loading="lazy">
+            <div class="mt-4">
+                <p id="lightbox-caption" class="font-cinzel text-2xl text-tribal-gold glow-text-strong"></p>
+                <p id="lightbox-description" class="font-cormorant text-tribal-cream/65 mt-1 italic text-lg"></p>
+            </div>
+        </div>
+
+        <button
+            class="absolute left-4 top-1/2 transform -translate-y-1/2 text-white hover:text-tribal-gold transition-colors p-2 md:p-4"
+            onclick="event.stopPropagation(); navigateLightbox(-1)" aria-label="Previous image">
+            <svg class="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+            </svg>
+        </button>
+        <button
+            class="absolute right-4 top-1/2 transform -translate-y-1/2 text-white hover:text-tribal-gold transition-colors p-2 md:p-4"
+            onclick="event.stopPropagation(); navigateLightbox(1)" aria-label="Next image">
+            <svg class="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+        </button>
+
+        <div class="absolute bottom-6 left-1/2 transform -translate-x-1/2 text-tribal-cream/65 font-cormorant text-lg">
+            <span id="lightbox-counter"></span>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+    <!-- SREEMAA OFFSET PRINTING PRESS SECTION -->
+    <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+    <section id="printing" class="relative py-20 sm:py-32 bg-tribal-dark overflow-hidden">
+
+        <!-- Background Warli decorations - GLOWING -->
+        <div class="absolute top-20 left-10 warli-pulse-glow float-gentle">
+            <svg width="110" height="130" viewBox="0 0 100 120">
+                <!-- Person writing -->
+                <circle cx="50" cy="20" r="12" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.8)"
+                    stroke-width="2" />
+                <polygon points="50,32 30,78 70,78" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.8)"
+                    stroke-width="2" />
+                <line x1="35" y1="78" x2="28" y2="105" stroke="rgba(255,240,220,0.75)" stroke-width="1.5" />
+                <line x1="65" y1="78" x2="72" y2="105" stroke="rgba(255,240,220,0.75)" stroke-width="1.5" />
+                <!-- Paper -->
+                <rect x="78" y="55" width="22" height="28" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.7)"
+                    stroke-width="1.5" />
+                <line x1="82" y1="62" x2="96" y2="62" stroke="rgba(255,240,220,0.5)" stroke-width="0.8" />
+                <line x1="82" y1="70" x2="94" y2="70" stroke="rgba(255,240,220,0.5)" stroke-width="0.8" />
+            </svg>
+        </div>
+
+        <div class="absolute bottom-20 right-10 warli-pulse-glow float-gentle-delay hidden lg:block">
+            <svg width="130" height="110" viewBox="0 0 120 100">
+                <!-- Printing press -->
+                <rect x="10" y="30" width="100" height="50" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.7)"
+                    stroke-width="2" />
+                <rect x="20" y="40" width="42" height="32" fill="none" stroke="rgba(255,240,220,0.6)"
+                    stroke-width="1.5" />
+                <rect x="72" y="45" width="32" height="22" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.7)"
+                    stroke-width="1.5" />
+                <circle cx="60" cy="55" r="10" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.7)"
+                    stroke-width="1.5" />
+                <line x1="60" y1="45" x2="60" y2="30" stroke="rgba(255,240,220,0.8)" stroke-width="2" />
+            </svg>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Section Title with Brand Name -->
+            <div class="text-center mb-16 fade-up">
+                <span class="font-amatic text-2xl sm:text-3xl text-tribal-gold tracking-[0.4em] uppercase glow-text">Our
+                    Printing Services</span>
+
+                <!-- SreeMaa Offset Brand Name - HIGHLIGHTED -->
+                <div class="mt-6 mb-4">
+                    <h2 class="font-cinzel text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-wider">
+                        <span class="brand-name">SreeMaa Offset</span>
+                    </h2>
+                </div>
+                <p class="font-cormorant text-xl sm:text-2xl text-tribal-cream/70 italic">Printing Press</p>
+
+                <div class="warli-divider mt-6">
+                    <div class="line"></div>
+                    <div class="diamond"></div>
+                    <div class="diamond small"></div>
+                    <div class="diamond"></div>
+                    <div class="line"></div>
+                </div>
+                <p class="font-cormorant text-lg sm:text-xl text-tribal-cream/65 mt-6 max-w-3xl mx-auto">
+                    Quality printing services for all your special occasions. From wedding invitation cards to birthday
+                    cards,
+                    we craft beautiful memories on paper with precision and care.
+                </p>
+            </div>
+
+            <!-- About SreeMaa Offset -->
+            <div class="fade-up mb-12">
+                <div class="bg-tribal-red/25 border border-white/10 rounded-xl p-8 sm:p-10 glow-border">
+                    <div class="flex flex-col lg:flex-row items-center gap-8">
+                        <!-- Printing Press Icon -->
+                        <div class="flex-shrink-0 warli-glow-gold">
+                            <svg class="w-32 h-32" viewBox="0 0 120 120">
+                                <!-- Printing press illustration -->
+                                <rect x="15" y="35" width="90" height="50" fill="rgba(212,165,116,0.15)"
+                                    stroke="rgba(212,165,116,0.8)" stroke-width="2" rx="4" />
+                                <rect x="25" y="45" width="35" height="30" fill="none" stroke="rgba(212,165,116,0.6)"
+                                    stroke-width="1.5" />
+                                <!-- Paper output -->
+                                <rect x="70" y="50" width="28" height="18" fill="rgba(255,240,220,0.2)"
+                                    stroke="rgba(212,165,116,0.7)" stroke-width="1.5" />
+                                <line x1="75" y1="56" x2="93" y2="56" stroke="rgba(212,165,116,0.5)" stroke-width="1" />
+                                <line x1="75" y1="62" x2="90" y2="62" stroke="rgba(212,165,116,0.5)" stroke-width="1" />
+                                <!-- Handle -->
+                                <circle cx="55" cy="55" r="8" fill="rgba(212,165,116,0.2)"
+                                    stroke="rgba(212,165,116,0.8)" stroke-width="1.5" />
+                                <line x1="55" y1="47" x2="55" y2="35" stroke="rgba(212,165,116,0.8)" stroke-width="2" />
+                                <!-- Base -->
+                                <rect x="25" y="85" width="15" height="15" fill="rgba(212,165,116,0.15)"
+                                    stroke="rgba(212,165,116,0.6)" stroke-width="1.5" />
+                                <rect x="80" y="85" width="15" height="15" fill="rgba(212,165,116,0.15)"
+                                    stroke="rgba(212,165,116,0.6)" stroke-width="1.5" />
+                                <line x1="10" y1="85" x2="110" y2="85" stroke="rgba(212,165,116,0.8)"
+                                    stroke-width="2" />
+                                <!-- Top rollers -->
+                                <circle cx="35" cy="42" r="4" fill="rgba(212,165,116,0.3)"
+                                    stroke="rgba(212,165,116,0.6)" stroke-width="1" />
+                                <circle cx="50" cy="42" r="4" fill="rgba(212,165,116,0.3)"
+                                    stroke="rgba(212,165,116,0.6)" stroke-width="1" />
+                            </svg>
+                        </div>
+                        <div class="text-center lg:text-left">
+                            <h3 class="font-cinzel text-2xl sm:text-3xl text-tribal-gold mb-4 glow-text">About SreeMaa
+                                Offset</h3>
+                            <p class="font-cormorant text-lg text-tribal-cream/70 leading-relaxed">
+                                <strong class="text-tribal-gold">SreeMaa Offset</strong> is our dedicated printing press
+                                that specializes in creating
+                                beautiful, high-quality printed materials for all occasions. With years of experience
+                                and modern printing technology,
+                                we ensure every card tells your story perfectly. From elegant <strong
+                                    class="text-tribal-gold">wedding invitation cards</strong>
+                                to colorful <strong class="text-tribal-gold">birthday cards</strong>, we bring your
+                                celebrations to life on paper.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SPECIAL OFFER Banner - HIGHLIGHTED & GLOWING -->
+            <div class="fade-up mb-16">
+                <div
+                    class="bg-gradient-to-r from-tribal-gold/35 via-tribal-gold/25 to-tribal-gold/35 border-2 border-tribal-gold rounded-2xl p-8 sm:p-12 text-center relative overflow-hidden glow-border">
+                    <!-- Corner decorations -->
+                    <div class="absolute top-0 left-0 w-28 h-28">
+                        <svg viewBox="0 0 80 80" class="w-full h-full warli-glow">
+                            <path d="M0,0 L80,0 L0,80 Z" fill="rgba(212,165,116,0.25)" />
+                            <path d="M0,0 L60,0 L0,60 Z" fill="rgba(212,165,116,0.15)" />
+                        </svg>
+                    </div>
+                    <div class="absolute bottom-0 right-0 w-28 h-28">
+                        <svg viewBox="0 0 80 80" class="w-full h-full warli-glow">
+                            <path d="M80,80 L0,80 L80,0 Z" fill="rgba(212,165,116,0.25)" />
+                            <path d="M80,80 L20,80 L80,20 Z" fill="rgba(212,165,116,0.15)" />
+                        </svg>
+                    </div>
+
+                    <!-- Glowing border effect -->
+                    <div class="absolute inset-0 rounded-2xl"
+                        style="box-shadow: inset 0 0 50px rgba(212, 165, 116, 0.2);"></div>
+
+                    <div class="relative z-10">
+                        <!-- Exclusive Badge -->
+                        <div
+                            class="inline-block bg-tribal-gold text-tribal-dark font-cinzel text-base sm:text-lg tracking-widest uppercase px-8 py-3 rounded-full mb-6 special-offer-glow">
+                            ✦ EXCLUSIVE COMBO OFFER ✦
+                        </div>
+
+                        <h3 class="font-cinzel text-2xl sm:text-3xl md:text-4xl text-tribal-gold mb-6 glow-text-strong">
+                            Book Venue + Order Cards
+                        </h3>
+
+                        <!-- 10% OFF Highlight -->
+                        <div class="text-center mb-8">
+                            <div
+                                class="inline-block bg-tribal-deep/60 border-2 border-tribal-gold/50 rounded-2xl px-10 py-6">
+                                <span
+                                    class="font-cinzel text-tribal-cream text-6xl sm:text-7xl md:text-8xl special-offer-glow">10%</span>
+                                <span class="font-cinzel text-tribal-gold text-2xl sm:text-3xl ml-3 glow-text">EXTRA
+                                    OFF</span>
+                            </div>
+                        </div>
+
+                        <!-- Offer Description -->
+                        <div class="max-w-4xl mx-auto">
+                            <p class="font-cormorant text-lg sm:text-xl text-tribal-cream/90 leading-relaxed mb-6">
+                                Book your wedding at <strong class="text-tribal-gold glow-text">Baliphul Kalyan
+                                    Mandap</strong> and place your order for
+                                <strong class="text-tribal-gold glow-text">Wedding Invitation Cards</strong> or <strong
+                                    class="text-tribal-gold glow-text">Birthday Cards</strong>
+                                at <strong class="text-tribal-gold glow-text">SreeMaa Offset Printing Press</strong>
+                            </p>
+
+                            <div
+                                class="bg-tribal-deep/40 border border-tribal-gold/30 rounded-xl px-6 py-4 inline-block">
+                                <p class="font-cinzel text-tribal-gold text-lg sm:text-xl glow-text-strong">
+                                    🎉 Get an EXTRA <span
+                                        class="text-tribal-cream text-2xl sm:text-3xl special-offer-glow">10%
+                                        DISCOUNT</span> on all printing services! 🎉
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Applicable Items -->
+                        <div class="mt-10 flex flex-wrap justify-center gap-4 text-sm">
+                            <span
+                                class="bg-tribal-dark/50 px-6 py-3 rounded-full border border-tribal-gold/40 text-tribal-gold glow-text flex items-center">
+                                <span class="mr-2">💒</span> Wedding Invitation Cards
+                            </span>
+                            <span
+                                class="bg-tribal-dark/50 px-6 py-3 rounded-full border border-tribal-gold/40 text-tribal-gold glow-text flex items-center">
+                                <span class="mr-2">🎂</span> Birthday Cards
+                            </span>
+                            <span
+                                class="bg-tribal-dark/50 px-6 py-3 rounded-full border border-tribal-gold/40 text-tribal-gold glow-text flex items-center">
+                                <span class="mr-2">💌</span> Invitation Cards
+                            </span>
+                            <span
+                                class="bg-tribal-dark/50 px-6 py-3 rounded-full border border-tribal-gold/40 text-tribal-gold glow-text flex items-center">
+                                <span class="mr-2">📇</span> Visiting Cards
+                            </span>
+                        </div>
+
+                        <!-- Terms -->
+                        <p class="mt-8 font-cormorant text-tribal-cream/50 text-sm italic">
+                            *Offer valid when you book the venue and order printing services together. Contact us for
+                            more details.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Why Choose SreeMaa Offset -->
+            <div class="fade-up mb-16">
+                <h3 class="text-center font-cinzel text-2xl text-tribal-gold mb-10 glow-text">Why Choose SreeMaa Offset?
+                </h3>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="text-center p-6 bg-tribal-red/20 border border-white/10 rounded-xl glow-border">
+                        <div class="w-16 h-16 mx-auto mb-4 warli-glow-gold">
+                            <svg viewBox="0 0 60 60" class="w-full h-full">
+                                <circle cx="30" cy="30" r="25" fill="none" stroke="rgba(212,165,116,0.8)"
+                                    stroke-width="2" />
+                                <path d="M20,30 L28,38 L42,22" fill="none" stroke="rgba(212,165,116,0.9)"
+                                    stroke-width="3" />
+                            </svg>
+                        </div>
+                        <h4 class="font-cinzel text-tribal-gold mb-2">Premium Quality</h4>
+                        <p class="font-cormorant text-tribal-cream/60 text-sm">High-quality printing with vivid colors
+                        </p>
+                    </div>
+
+                    <div class="text-center p-6 bg-tribal-red/20 border border-white/10 rounded-xl glow-border">
+                        <div class="w-16 h-16 mx-auto mb-4 warli-glow-gold">
+                            <svg viewBox="0 0 60 60" class="w-full h-full">
+                                <circle cx="30" cy="15" r="10" fill="none" stroke="rgba(212,165,116,0.8)"
+                                    stroke-width="2" />
+                                <path d="M15,45 Q15,30 30,25 Q45,30 45,45" fill="none" stroke="rgba(212,165,116,0.8)"
+                                    stroke-width="2" />
+                                <path d="M30,35 L30,50" stroke="rgba(212,165,116,0.7)" stroke-width="1.5" />
+                            </svg>
+                        </div>
+                        <h4 class="font-cinzel text-tribal-gold mb-2">Custom Designs</h4>
+                        <p class="font-cormorant text-tribal-cream/60 text-sm">Personalized designs for your occasion
+                        </p>
+                    </div>
+
+                    <div class="text-center p-6 bg-tribal-red/20 border border-white/10 rounded-xl glow-border">
+                        <div class="w-16 h-16 mx-auto mb-4 warli-glow-gold">
+                            <svg viewBox="0 0 60 60" class="w-full h-full">
+                                <circle cx="30" cy="30" r="22" fill="none" stroke="rgba(212,165,116,0.8)"
+                                    stroke-width="2" />
+                                <path d="M30,12 L30,30 L42,30" fill="none" stroke="rgba(212,165,116,0.9)"
+                                    stroke-width="2" />
+                            </svg>
+                        </div>
+                        <h4 class="font-cinzel text-tribal-gold mb-2">Fast Delivery</h4>
+                        <p class="font-cormorant text-tribal-cream/60 text-sm">Quick turnaround time</p>
+                    </div>
+
+                    <div class="text-center p-6 bg-tribal-red/20 border border-white/10 rounded-xl glow-border">
+                        <div class="w-16 h-16 mx-auto mb-4 warli-glow-gold">
+                            <svg viewBox="0 0 60 60" class="w-full h-full">
+                                <path d="M30,10 L35,25 L50,25 L38,35 L42,50 L30,40 L18,50 L22,35 L10,25 L25,25 Z"
+                                    fill="rgba(212,165,116,0.2)" stroke="rgba(212,165,116,0.9)" stroke-width="2" />
+                            </svg>
+                        </div>
+                        <h4 class="font-cinzel text-tribal-gold mb-2">Best Prices</h4>
+                        <p class="font-cormorant text-tribal-cream/60 text-sm">Competitive and affordable rates</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Printing Services Grid -->
+            <div class="fade-up mb-16">
+                <h3 class="text-center font-cinzel text-2xl text-tribal-gold mb-10 glow-text">Our Printing Services</h3>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Wedding Invitation Cards -->
+                    <div
+                        class="service-card bg-tribal-red/45 border border-white/15 rounded-xl p-7 text-center relative overflow-hidden group glow-border">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-tribal-gold/15 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div class="relative z-10">
+                            <div class="w-18 h-18 mx-auto mb-5 warli-glow-gold">
+                                <svg viewBox="0 0 64 64" class="w-full h-full">
+                                    <rect x="8" y="8" width="48" height="48" rx="4" fill="rgba(212,165,116,0.15)"
+                                        stroke="rgba(212,165,116,0.9)" stroke-width="2" />
+                                    <path d="M32,45 L18,30 Q15,22 22,20 Q28,18 32,25 Q36,18 42,20 Q49,22 46,30 Z"
+                                        fill="rgba(212,165,116,0.2)" stroke="rgba(212,165,116,0.9)"
+                                        stroke-width="1.5" />
+                                </svg>
+                            </div>
+                            <h4 class="font-cinzel text-lg text-tribal-gold mb-2 glow-text">Wedding Cards</h4>
+                            <p class="font-cormorant text-tribal-cream/65 text-base">Elegant invitation designs for your
+                                special day</p>
+                        </div>
+                    </div>
+
+                    <!-- Birthday Cards -->
+                    <div class="service-card bg-tribal-red/45 border border-white/15 rounded-xl p-7 text-center relative overflow-hidden group glow-border"
+                        style="animation-delay: 0.1s;">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-tribal-gold/15 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div class="relative z-10">
+                            <div class="w-18 h-18 mx-auto mb-5 warli-glow-gold">
+                                <svg viewBox="0 0 64 64" class="w-full h-full">
+                                    <rect x="8" y="8" width="48" height="48" rx="4" fill="rgba(212,165,116,0.15)"
+                                        stroke="rgba(212,165,116,0.9)" stroke-width="2" />
+                                    <rect x="20" y="35" width="24" height="15" fill="rgba(212,165,116,0.2)"
+                                        stroke="rgba(212,165,116,0.9)" stroke-width="1.5" />
+                                    <line x1="26" y1="35" x2="26" y2="28" stroke="rgba(212,165,116,0.9)"
+                                        stroke-width="1.5" />
+                                    <line x1="32" y1="35" x2="32" y2="25" stroke="rgba(212,165,116,0.9)"
+                                        stroke-width="1.5" />
+                                    <line x1="38" y1="35" x2="38" y2="28" stroke="rgba(212,165,116,0.9)"
+                                        stroke-width="1.5" />
+                                    <ellipse cx="26" cy="26" rx="2.5" ry="4" fill="rgba(255,200,100,0.4)"
+                                        stroke="rgba(255,200,100,0.8)" stroke-width="0.8" />
+                                    <ellipse cx="32" cy="23" rx="2.5" ry="4" fill="rgba(255,200,100,0.4)"
+                                        stroke="rgba(255,200,100,0.8)" stroke-width="0.8" />
+                                    <ellipse cx="38" cy="26" rx="2.5" ry="4" fill="rgba(255,200,100,0.4)"
+                                        stroke="rgba(255,200,100,0.8)" stroke-width="0.8" />
+                                </svg>
+                            </div>
+                            <h4 class="font-cinzel text-lg text-tribal-gold mb-2 glow-text">Birthday Cards</h4>
+                            <p class="font-cormorant text-tribal-cream/65 text-base">Celebrate every year beautifully
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Invitation Cards -->
+                    <div class="service-card bg-tribal-red/45 border border-white/15 rounded-xl p-7 text-center relative overflow-hidden group glow-border"
+                        style="animation-delay: 0.2s;">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-tribal-gold/15 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div class="relative z-10">
+                            <div class="w-18 h-18 mx-auto mb-5 warli-glow-gold">
+                                <svg viewBox="0 0 64 64" class="w-full h-full">
+                                    <rect x="8" y="16" width="48" height="36" rx="2" fill="rgba(212,165,116,0.15)"
+                                        stroke="rgba(212,165,116,0.9)" stroke-width="2" />
+                                    <path d="M8,16 L32,40 L56,16" fill="none" stroke="rgba(212,165,116,0.9)"
+                                        stroke-width="2" />
+                                    <circle cx="32" cy="38" r="7" fill="rgba(212,165,116,0.25)"
+                                        stroke="rgba(212,165,116,0.7)" stroke-width="1.2" />
+                                </svg>
+                            </div>
+                            <h4 class="font-cinzel text-lg text-tribal-gold mb-2 glow-text">Invitation Cards</h4>
+                            <p class="font-cormorant text-tribal-cream/65 text-base">For all your special events</p>
+                        </div>
+                    </div>
+
+                    <!-- Visiting Cards -->
+                    <div class="service-card bg-tribal-red/45 border border-white/15 rounded-xl p-7 text-center relative overflow-hidden group glow-border"
+                        style="animation-delay: 0.3s;">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-tribal-gold/15 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div class="relative z-10">
+                            <div class="w-18 h-18 mx-auto mb-5 warli-glow-gold">
+                                <svg viewBox="0 0 64 64" class="w-full h-full">
+                                    <rect x="8" y="22" width="42" height="26" rx="2" fill="rgba(212,165,116,0.1)"
+                                        stroke="rgba(212,165,116,0.6)" stroke-width="1.2" />
+                                    <rect x="12" y="18" width="42" height="26" rx="2" fill="rgba(212,165,116,0.15)"
+                                        stroke="rgba(212,165,116,0.75)" stroke-width="1.5" />
+                                    <rect x="16" y="14" width="42" height="26" rx="2" fill="rgba(212,165,116,0.2)"
+                                        stroke="rgba(212,165,116,0.9)" stroke-width="2" />
+                                    <line x1="22" y1="22" x2="42" y2="22" stroke="rgba(212,165,116,0.7)"
+                                        stroke-width="1.2" />
+                                    <line x1="22" y1="28" x2="52" y2="28" stroke="rgba(212,165,116,0.5)"
+                                        stroke-width="1" />
+                                </svg>
+                            </div>
+                            <h4 class="font-cinzel text-lg text-tribal-gold mb-2 glow-text">Visiting Cards</h4>
+                            <p class="font-cormorant text-tribal-cream/65 text-base">Professional business cards</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- More Services -->
+            <div class="fade-up text-center mb-12">
+                <p class="font-cormorant text-tribal-cream/55 text-lg mb-4">We also print:</p>
+                <div class="flex flex-wrap justify-center gap-3">
+                    <span
+                        class="bg-tribal-red/55 border border-white/15 px-5 py-2.5 rounded-full text-tribal-cream/75 text-sm">Flex
+                        Banners</span>
+                    <span
+                        class="bg-tribal-red/55 border border-white/15 px-5 py-2.5 rounded-full text-tribal-cream/75 text-sm">Pamphlets</span>
+                    <span
+                        class="bg-tribal-red/55 border border-white/15 px-5 py-2.5 rounded-full text-tribal-cream/75 text-sm">Brochures</span>
+                    <span
+                        class="bg-tribal-red/55 border border-white/15 px-5 py-2.5 rounded-full text-tribal-cream/75 text-sm">Bill
+                        Books</span>
+                    <span
+                        class="bg-tribal-red/55 border border-white/15 px-5 py-2.5 rounded-full text-tribal-cream/75 text-sm">Letterheads</span>
+                    <span
+                        class="bg-tribal-red/55 border border-white/15 px-5 py-2.5 rounded-full text-tribal-cream/75 text-sm">Posters</span>
+                    <span
+                        class="bg-tribal-red/55 border border-white/15 px-5 py-2.5 rounded-full text-tribal-cream/75 text-sm">Certificates</span>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="text-center fade-up">
+                <a href="tel:9937665320"
+                    class="inline-block pulse-ring bg-tribal-gold text-tribal-dark font-cinzel text-lg tracking-[0.2em] uppercase px-14 py-5 rounded-full hover:bg-tribal-cream transition-all duration-500 shadow-lg shadow-tribal-gold/30">
+                    <span class="flex items-center space-x-3">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
+                        <span>Get Quote: 9937665320</span>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quotes Section -->
+    <section id="quotes"
+        class="relative py-20 sm:py-32 bg-gradient-to-b from-tribal-dark to-tribal-red overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Title -->
+            <div class="text-center mb-16 fade-up">
+                <span
+                    class="font-amatic text-2xl sm:text-3xl text-tribal-gold tracking-[0.4em] uppercase glow-text">Whispers
+                    of Love</span>
+                <h2
+                    class="font-cinzel text-3xl sm:text-4xl md:text-5xl text-tribal-cream mt-4 tracking-wide glow-text-strong">
+                    Nature's Blessings
+                </h2>
+                <div class="warli-divider mt-6">
+                    <div class="line"></div>
+                    <div class="diamond small"></div>
+                    <div class="diamond"></div>
+                    <div class="diamond small"></div>
+                    <div class="line"></div>
+                </div>
+            </div>
+
+            <!-- Quote 1 -->
+            <div class="fade-up mb-16 sm:mb-20 relative">
+                <div class="max-w-3xl mx-auto text-center relative">
+                    <span class="quote-mark absolute -top-8 left-0 sm:left-8">"</span>
+                    <blockquote
+                        class="font-cormorant italic text-xl sm:text-2xl md:text-3xl text-tribal-cream/85 leading-relaxed px-8 sm:px-16">
+                        Where nature whispers and love blossoms, weddings become unforgettable.
+                    </blockquote>
+                    <span class="quote-mark absolute -bottom-12 right-0 sm:right-8">"</span>
+                </div>
+                <div class="flex justify-center mt-8">
+                    <svg width="100" height="30" viewBox="0 0 100 30" class="warli-glow">
+                        <path d="M0,15 Q25,0 50,15 Q75,30 100,15" fill="none" stroke="rgba(255,240,220,0.5)"
+                            stroke-width="1.5" />
+                        <circle cx="50" cy="15" r="4" fill="rgba(255,240,220,0.7)" />
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Quote 2 -->
+            <div class="fade-up mb-16 sm:mb-20 relative">
+                <div class="max-w-3xl mx-auto text-center relative">
+                    <span class="quote-mark absolute -top-8 left-0 sm:left-8">"</span>
+                    <blockquote
+                        class="font-cormorant italic text-xl sm:text-2xl md:text-3xl text-tribal-cream/85 leading-relaxed px-8 sm:px-16">
+                        A peaceful place, a sacred promise, and a lifetime of love begins here.
+                    </blockquote>
+                    <span class="quote-mark absolute -bottom-12 right-0 sm:right-8">"</span>
+                </div>
+                <div class="flex justify-center mt-8">
+                    <svg width="120" height="40" viewBox="0 0 120 40" class="warli-glow">
+                        <path d="M20,25 Q30,15 40,20 Q50,15 60,25" fill="none" stroke="rgba(255,240,220,0.5)"
+                            stroke-width="1.5" />
+                        <path d="M60,25 Q70,15 80,20 Q90,15 100,25" fill="none" stroke="rgba(255,240,220,0.5)"
+                            stroke-width="1.5" />
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Quote 3 -->
+            <div class="fade-up relative">
+                <div class="max-w-3xl mx-auto text-center relative">
+                    <span class="quote-mark absolute -top-8 left-0 sm:left-8">"</span>
+                    <blockquote
+                        class="font-cormorant italic text-xl sm:text-2xl md:text-3xl text-tribal-cream/85 leading-relaxed px-8 sm:px-16">
+                        In the calm embrace of nature, two hearts become one.
+                    </blockquote>
+                    <span class="quote-mark absolute -bottom-12 right-0 sm:right-8">"</span>
+                </div>
+                <div class="flex justify-center mt-8">
+                    <svg width="80" height="40" viewBox="0 0 80 40" class="warli-glow">
+                        <path d="M40,35 L15,20 Q10,10 20,8 Q30,6 40,18 Q50,6 60,8 Q70,10 65,20 Z"
+                            fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.6)" stroke-width="1.5" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guestbook / Leave a Comment Section -->
+    <section id="guestbook" class="relative py-20 sm:py-32 bg-tribal-red overflow-hidden border-t border-white/10">
+        <!-- Background Warli art - subtle glowing scattered elements -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <pattern id="warli-stars" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+                    <circle cx="20" cy="20" r="1.5" fill="#fff" />
+                    <circle cx="70" cy="60" r="1" fill="#fff" />
+                    <circle cx="40" cy="90" r="2" fill="#fff" />
+                </pattern>
+                <rect x="0" y="0" width="100%" height="100%" fill="url(#warli-stars)" />
+            </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Section Title -->
+            <div class="text-center mb-12 sm:mb-16 fade-up">
+                <span class="font-amatic text-2xl sm:text-3xl text-tribal-gold tracking-[0.4em] uppercase glow-text">Guestbook</span>
+                <h2 class="font-cinzel text-3xl sm:text-4xl md:text-5xl text-tribal-cream mt-4 tracking-wide glow-text-strong">
+                    Share Your Thoughts
+                </h2>
+                <div class="warli-divider mt-6">
+                    <div class="line"></div>
+                    <div class="diamond"></div>
+                    <div class="diamond small"></div>
+                    <div class="diamond"></div>
+                    <div class="line"></div>
+                </div>
+                <p class="font-cormorant text-lg sm:text-x text-tribal-cream/65 mt-6 italic max-w-2xl mx-auto">
+                    Leave a sweet message or review for the lovely couple or our venue.
+                </p>
+            </div>
+
+            <!-- Comment Form -->
+            <div class="bg-tribal-dark/80 backdrop-blur-md border border-white/15 rounded-2xl p-8 sm:p-12 fade-up relative glow-border">
+                <form id="comment-form" onsubmit="event.preventDefault(); showCommentSuccess();" class="space-y-6 sm:space-y-8 relative z-10">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+                        <!-- Name Field -->
+                        <div>
+                            <label for="comment-name" class="block font-cinzel text-tribal-gold text-lg mb-2 glow-text">Your Name</label>
+                            <input type="text" id="comment-name" required
+                                class="w-full bg-transparent border-b-2 border-tribal-cream/20 font-cormorant text-xl text-tribal-cream px-2 py-3 focus:outline-none focus:border-tribal-gold transition-colors"
+                                placeholder="E.g. Priya & Rahul">
+                        </div>
+                        <!-- Relation / Title Field -->
+                        <div>
+                            <label for="comment-relation" class="block font-cinzel text-tribal-gold text-lg mb-2 glow-text">Relation / Guest Type</label>
+                            <input type="text" id="comment-relation" 
+                                class="w-full bg-transparent border-b-2 border-tribal-cream/20 font-cormorant text-xl text-tribal-cream px-2 py-3 focus:outline-none focus:border-tribal-gold transition-colors"
+                                placeholder="E.g. Friend of Bride">
+                        </div>
+                    </div>
+
+                    <!-- Message Field -->
+                    <div>
+                        <label for="comment-message" class="block font-cinzel text-tribal-gold text-lg mb-2 glow-text">Your Message</label>
+                        <textarea id="comment-message" rows="4" required
+                            class="w-full bg-transparent border-2 border-tribal-cream/20 rounded-xl font-cormorant text-xl text-tribal-cream p-4 focus:outline-none focus:border-tribal-gold transition-colors resize-none"
+                            placeholder="Write your beautiful wishes or venue review here..."></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="text-center pt-4">
+                        <button type="submit"
+                            class="inline-flex items-center space-x-3 advance-btn bg-tribal-gold text-tribal-dark font-cinzel text-lg tracking-[0.2em] uppercase px-12 py-4 rounded-full hover:bg-tribal-cream transition-all duration-500 shadow-lg shadow-tribal-gold/30 group">
+                            <svg class="w-5 h-5 group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                            </svg>
+                            <span>Post Message</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Success Message overlay (Hidden by default) -->
+                <div id="comment-success" class="absolute inset-0 bg-tribal-dark/95 backdrop-blur-lg rounded-2xl flex flex-col items-center justify-center text-center p-8 opacity-0 pointer-events-none transition-opacity duration-500 z-20">
+                    <div class="warli-glow-gold mb-6">
+                        <svg class="w-20 h-20 text-tribal-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-cinzel text-3xl text-tribal-gold mb-4 glow-text">Thank You!</h3>
+                    <p class="font-cormorant text-xl text-tribal-cream/80">Your heartfelt message has been gracefully received.</p>
+                    <button onclick="resetCommentForm()" class="mt-8 font-cinzel text-sm text-tribal-cream/60 hover:text-tribal-gold uppercase tracking-widest transition-colors border-b border-transparent hover:border-tribal-gold">
+                        Write another message
+                    </button>
+                </div>
+            </div>
+
+            <!-- Display Reviews -->
+            <div class="mt-16">
+                <h3 class="font-cinzel text-2xl text-tribal-gold mb-8 text-center glow-text">Recent Blessings</h3>
+                <div id="reviews-container" class="grid sm:grid-cols-2 gap-6">
+                    <!-- Reviews will be injected here by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="relative py-20 sm:py-32 bg-tribal-dark overflow-hidden">
+        <!-- Background village scene -->
+        <div class="absolute bottom-0 left-0 right-0 opacity-10 warli-glow">
+            <svg class="w-full" height="150" viewBox="0 0 1200 150" preserveAspectRatio="xMidYMid slice">
+                <line x1="0" y1="140" x2="1200" y2="140" stroke="rgba(255,240,220,0.5)" stroke-width="1.5" />
+                <g transform="translate(100,60)">
+                    <polygon points="40,0 0,40 80,40" fill="none" stroke="rgba(255,240,220,0.5)" stroke-width="1.5" />
+                    <rect x="10" y="40" width="60" height="40" fill="none" stroke="rgba(255,240,220,0.5)"
+                        stroke-width="1.5" />
+                </g>
+                <g transform="translate(350,50)">
+                    <line x1="30" y1="90" x2="30" y2="30" stroke="rgba(255,240,220,0.5)" stroke-width="2" />
+                    <circle cx="30" cy="18" r="18" fill="none" stroke="rgba(255,240,220,0.4)" stroke-width="1" />
+                </g>
+                <g transform="translate(600,55)">
+                    <polygon points="50,0 0,50 100,50" fill="none" stroke="rgba(255,240,220,0.5)" stroke-width="1.5" />
+                    <rect x="15" y="50" width="70" height="45" fill="none" stroke="rgba(255,240,220,0.5)"
+                        stroke-width="1.5" />
+                </g>
+                <g transform="translate(900,45)">
+                    <line x1="35" y1="95" x2="35" y2="35" stroke="rgba(255,240,220,0.5)" stroke-width="2" />
+                    <circle cx="35" cy="22" r="20" fill="none" stroke="rgba(255,240,220,0.4)" stroke-width="1" />
+                </g>
+            </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Section Title -->
+            <div class="text-center mb-16 fade-up">
+                <span
+                    class="font-amatic text-2xl sm:text-3xl text-tribal-gold tracking-[0.4em] uppercase glow-text">Reach
+                    Us</span>
+                <h2
+                    class="font-cinzel text-3xl sm:text-4xl md:text-5xl text-tribal-cream mt-4 tracking-wide glow-text-strong">
+                    Contact Information
+                </h2>
+                <div class="warli-divider mt-6">
+                    <div class="line"></div>
+                    <div class="diamond"></div>
+                    <div class="diamond small"></div>
+                    <div class="diamond"></div>
+                    <div class="line"></div>
+                </div>
+            </div>
+
+            <!-- Contact Cards -->
+            <div class="grid sm:grid-cols-2 gap-6 mb-12">
+                <!-- Location -->
+                <div class="fade-up bg-tribal-red/20 border border-white/10 rounded-xl p-8 text-center glow-border">
+                    <div
+                        class="w-16 h-16 mx-auto mb-4 bg-tribal-gold/20 rounded-full flex items-center justify-center warli-glow-gold">
+                        <svg class="w-8 h-8 text-tribal-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-cinzel text-xl text-tribal-gold mb-2 glow-text">Location</h3>
+                    <p class="font-cormorant text-xl text-tribal-cream/80">Ektaguda, Jeypore</p>
+                    <p class="font-cormorant text-tribal-cream/50 mt-2 text-sm italic">Odisha, India</p>
+                </div>
+
+                <!-- Phone -->
+                <div class="fade-up bg-tribal-red/20 border border-white/10 rounded-xl p-8 text-center glow-border"
+                    style="animation-delay: 0.1s;">
+                    <div
+                        class="w-16 h-16 mx-auto mb-4 bg-tribal-gold/20 rounded-full flex items-center justify-center warli-glow-gold">
+                        <svg class="w-8 h-8 text-tribal-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-cinzel text-xl text-tribal-gold mb-2 glow-text">Phone</h3>
+                    <a href="tel:9937665320"
+                        class="font-cormorant text-xl text-tribal-cream/80 hover:text-tribal-gold transition-colors">
+                        9937665320
+                    </a>
+                    <p class="font-cormorant text-tribal-cream/50 mt-2 text-sm italic">Available all days</p>
+                </div>
+            </div>
+
+            <!-- Services Summary -->
+            <div class="fade-up bg-tribal-red/30 border border-white/10 rounded-xl p-8 text-center mb-12 glow-border">
+                <h3 class="font-cinzel text-xl text-tribal-gold mb-4 glow-text">Our Services</h3>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span class="bg-tribal-dark/50 px-5 py-2 rounded-full text-tribal-cream/70 font-cormorant">🏛️
+                        Baliphul Kalyan Mandap - Wedding Venue</span>
+                    <span class="bg-tribal-dark/50 px-5 py-2 rounded-full text-tribal-cream/70 font-cormorant">🖨️
+                        SreeMaa Offset - Printing Press</span>
+                </div>
+                <!-- Offer Reminder -->
+                <div class="mt-6 bg-tribal-gold/15 border border-tribal-gold/30 rounded-lg px-6 py-4 inline-block">
+                    <p class="font-cormorant text-tribal-gold text-base glow-text">
+                        ✨ Book Venue + Order Cards = <span class="font-cinzel text-lg special-offer-glow">10% EXTRA
+                            OFF</span> on Printing! ✨
+                    </p>
+                </div>
+            </div>
+
+            <!-- Main CTA -->
+            <div class="text-center fade-up">
+                <div class="warli-divider mb-8">
+                    <div class="line"></div>
+                    <div class="diamond small"></div>
+                    <div class="diamond"></div>
+                    <div class="diamond small"></div>
+                    <div class="line"></div>
+                </div>
+                <p class="font-cormorant italic text-xl text-tribal-cream/60 mb-8">
+                    Ready to celebrate your special day with us?
+                </p>
+                <a href="tel:9937665320"
+                    class="inline-block pulse-ring bg-tribal-gold text-tribal-dark font-cinzel text-xl tracking-[0.3em] uppercase px-12 sm:px-16 py-5 rounded-full hover:bg-tribal-cream transition-all duration-500 shadow-lg shadow-tribal-gold/30">
+                    <span class="flex items-center space-x-3">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
+                        <span>Call Now</span>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative bg-tribal-deep py-12 border-t border-white/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <!-- Warli couple -->
+                <div class="mb-6 warli-glow">
+                    <svg class="mx-auto" width="70" height="55" viewBox="0 0 80 60">
+                        <circle cx="30" cy="12" r="8" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.7)"
+                            stroke-width="1.5" />
+                        <polygon points="30,20 20,45 40,45" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.7)"
+                            stroke-width="1.5" />
+                        <circle cx="55" cy="12" r="8" fill="rgba(255,240,220,0.15)" stroke="rgba(255,240,220,0.7)"
+                            stroke-width="1.5" />
+                        <polygon points="55,20 42,48 68,48" fill="rgba(255,240,220,0.1)" stroke="rgba(255,240,220,0.7)"
+                            stroke-width="1.5" />
+                    </svg>
+                </div>
+
+                <h3 class="font-cinzel text-2xl sm:text-3xl text-tribal-gold tracking-wider mb-2 glow-text-strong">
+                    Baliphul Kalyan Mandap
+                </h3>
+                <p class="font-cormorant text-tribal-cream/55 text-lg italic mb-1">
+                    Wedding Venue
+                </p>
+                <p class="font-cinzel text-tribal-gold text-xl mb-1 glow-text">
+                    & SreeMaa Offset
+                </p>
+                <p class="font-cormorant text-tribal-cream/55 text-lg italic mb-4">
+                    Printing Press
+                </p>
+                <p class="font-cormorant text-tribal-cream/45 text-base mb-6">
+                    Where traditions meet nature
+                </p>
+
+                <div class="diamond-pattern mb-6">
+                    <div class="diamond small"></div>
+                    <div class="diamond"></div>
+                    <div class="diamond small"></div>
+                </div>
+
+                <div
+                    class="flex flex-col sm:flex-row justify-center items-center space-y-2 sm:space-y-0 sm:space-x-8 text-tribal-cream/45 font-cormorant text-base mb-6">
+                    <span>📍 Ektaguda, Jeypore</span>
+                    <span class="hidden sm:inline">•</span>
+                    <a href="tel:9937665320" class="hover:text-tribal-gold transition-colors">📞 9937665320</a>
+                </div>
+
+                <!-- Special Offer Reminder -->
+                <div class="bg-tribal-gold/15 border border-tribal-gold/30 rounded-lg px-6 py-3 inline-block mb-6">
+                    <p class="font-cormorant text-tribal-gold text-sm glow-text">
+                        ✦ Book venue + Order printing = <span class="special-offer-glow">10% EXTRA OFF</span> ✦
+                    </p>
+                </div>
+
+                <p class="font-cormorant text-tribal-cream/30 text-sm">
+                    © 2024 Baliphul Kalyan Mandap & SreeMaa Offset. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop"
+        class="fixed bottom-8 right-8 w-14 h-14 bg-tribal-gold/25 border-2 border-tribal-gold/60 rounded-full flex items-center justify-center text-tribal-gold hover:bg-tribal-gold hover:text-tribal-dark transition-all duration-300 opacity-0 pointer-events-none z-50 glow-border">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <script>
+        // Register GSAP ScrollTrigger
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Initialize Lenis
+        const lenis = new Lenis({
+            duration: 1.2,
+            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+            direction: 'vertical',
+            gestureDirection: 'vertical',
+            smooth: true,
+        });
+
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        // Integrate Lenis with GSAP ScrollTrigger
+        lenis.on('scroll', ScrollTrigger.update);
+        gsap.ticker.add((time) => {
+            lenis.raf(time * 1000);
+        });
+        gsap.ticker.lagSmoothing(0, 0);
+
+        // Custom Cursor Logic
+        const cursorDot = document.getElementById("cursor-dot");
+        const cursorOutline = document.getElementById("cursor-outline");
+        
+        window.addEventListener("mousemove", function (e) {
+            const posX = e.clientX;
+            const posY = e.clientY;
+            
+            cursorDot.style.left = `${posX}px`;
+            cursorDot.style.top = `${posY}px`;
+            
+            gsap.to(cursorOutline, {
+                x: posX,
+                y: posY,
+                duration: 0.15,
+                ease: "power2.out"
+            });
+        });
+
+        const hoverables = document.querySelectorAll("a, button, .cursor-pointer, input, textarea");
+        hoverables.forEach((el) => {
+            el.addEventListener("mouseenter", () => {
+                gsap.to(cursorOutline, { width: 60, height: 60, backgroundColor: "rgba(212, 165, 116, 0.1)", duration: 0.2 });
+            });
+            el.addEventListener("mouseleave", () => {
+                gsap.to(cursorOutline, { width: 40, height: 40, backgroundColor: "transparent", duration: 0.2 });
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function toggleMobileMenu() {
+            const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+            mobileMenuBtn.setAttribute('aria-expanded', !isExpanded);
+            
+            if (!isExpanded) {
+                mobileMenu.classList.remove('max-h-0', 'opacity-0');
+                mobileMenu.classList.add('max-h-[500px]', 'opacity-100');
+            } else {
+                mobileMenu.classList.remove('max-h-[500px]', 'opacity-100');
+                mobileMenu.classList.add('max-h-0', 'opacity-0');
+            }
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+        // Close mobile menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                if(mobileMenuBtn.getAttribute('aria-expanded') === 'true') {
+                    toggleMobileMenu();
+                }
+            });
+        });
+
+        // Navbar background on scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.style.background = 'rgba(61, 10, 10, 0.95)';
+                navbar.style.backdropFilter = 'blur(10px)';
+                navbar.style.boxShadow = '0 2px 30px rgba(0,0,0,0.4)';
+            } else {
+                navbar.style.background = 'transparent';
+                navbar.style.backdropFilter = 'none';
+                navbar.style.boxShadow = 'none';
+            }
+        });
+
+        // Back to top button
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                backToTop.style.opacity = '1';
+                backToTop.style.pointerEvents = 'auto';
+            } else {
+                backToTop.style.opacity = '0';
+                backToTop.style.pointerEvents = 'none';
+            }
+        });
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // GSAP Scroll Animations with matchMedia for responsiveness
+        const mm = gsap.matchMedia();
+
+        mm.add("(min-width: 768px)", () => {
+            // Desktop animations
+            const fadeUpElements = document.querySelectorAll('.fade-up');
+            fadeUpElements.forEach((el) => {
+                gsap.fromTo(el,
+                    { opacity: 0, y: 60 },
+                    {
+                        opacity: 1,
+                        y: 0,
+                        duration: 1,
+                        ease: 'power3.out',
+                        scrollTrigger: {
+                            trigger: el,
+                            start: 'top 85%',
+                            toggleActions: 'play none none none'
+                        }
+                    }
+                );
+            });
+
+            // Hero subtitle animation
+            gsap.fromTo('#hero-subtitle',
+                { opacity: 0, y: 30 },
+                { opacity: 1, y: 0, duration: 2, delay: 1, ease: 'power2.out' }
+            );
+
+            // Desktop Parallax for Warli Elements
+            gsap.to(".bird-fly", {
+                y: -100, x: 200, ease: "none",
+                scrollTrigger: { trigger: "#hero", start: "top top", end: "bottom top", scrub: 1 }
+            });
+            gsap.to(".tree-sway", {
+                y: 50, ease: "none",
+                scrollTrigger: { trigger: "#hero", start: "top top", end: "bottom top", scrub: 1 }
+            });
+            gsap.to(".sun-glow", {
+                y: 100, rotation: 45, ease: "none",
+                scrollTrigger: { trigger: "#hero", start: "top top", end: "bottom top", scrub: 1 }
+            });
+            gsap.to(".doli-group", {
+                x: -300, ease: "none",
+                scrollTrigger: { trigger: "#about", start: "top bottom", end: "bottom top", scrub: 1 }
+            });
+            
+            // Sequential fade effect on village scene
+            gsap.from(".procession-glow g", {
+                opacity: 0, y: 20, duration: 1.2, ease: "power2.out", stagger: 0.15,
+                scrollTrigger: { trigger: ".procession-glow", start: "top 80%", once: true }
+            });
+        });
+
+        mm.add("(max-width: 767px)", () => {
+            // Mobile animations - reduced motion for performance
+            const fadeUpElements = document.querySelectorAll('.fade-up');
+            fadeUpElements.forEach((el) => {
+                gsap.fromTo(el,
+                    { opacity: 0, y: 30 },
+                    {
+                        opacity: 1,
+                        y: 0,
+                        duration: 0.8,
+                        ease: 'power2.out',
+                        scrollTrigger: {
+                            trigger: el,
+                            start: 'top 90%',
+                            toggleActions: 'play none none none'
+                        }
+                    }
+                );
+            });
+
+            // Hero subtitle animation
+            gsap.fromTo('#hero-subtitle',
+                { opacity: 0, y: 15 },
+                { opacity: 1, y: 0, duration: 1.5, delay: 0.5, ease: 'power2.out' }
+            );
+        });
+
+        // Lightbox Functionality
+        const galleryImages = [
+            { src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqtWPBhWgfH2F5CyETOGnqXXPRkN7oQRyYtKCcsovGi6wzt5DlnoDQ4twudtB416nvlr8uozFhbwU6zdKGYhEoBm-Lo90TAe5rY7ubgdiludkoJ5vey-N2uBW9H_48XAXyU2rlPMRvnw-A4=s1360-w1360-h1020-rw', title: 'The Mandap', desc: 'Sacred wedding ceremony space' },
+            { src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAwep0Asur8CIlE0CcHRBvYXlyZbe_uB4phDW_IR3iBWtSshotNayrRw8DpeNnh3x4srxsbybYbZtkgu_O-_gl-GdSP4vp43IIxpvCfsgZZfrG2uKmSZ5fXELduFnnyQFD6-uJwckkfVrphtA=s1360-w1360-h1020-rw', title: 'Garden Area', desc: 'Lush green surroundings' },
+            { src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAwep7CvtW5i-NQp8ynZfcR18C0VGDaR3TeM7o55UX2eFNOWPa57eZvuak9SBt9qiGUqraAXcHHLaNXbryD-mQMUKOJ3bHkqR_1e_cj8oQHs63VJtFSx9_u2wsF-R1Ab8RrjtdM8rJWcu3DuQ=s1360-w1360-h1020-rw', title: 'Main Hall', desc: 'Spacious celebration hall' },
+            { src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAwepD-AGbNpSByaAtbJAziS_kakdA5Vi4wPLLWK2PSHqg9c6GYzmaV8BYljOoHIXUg0OfCf-p5XUMeymTmnASWgBsq9WM1vK4ajK1LYnzaRtYP_9D5GuAIwyonaEat4HUhJ3EL1IcNhfn0PZV=s1360-w1360-h1020-rw', title: 'Celebration', desc: 'Making memories' }
+        ];
+
+        let currentLightboxIndex = 0;
+
+        function openLightbox(index) {
+            currentLightboxIndex = index;
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImage = document.getElementById('lightbox-image');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+            const lightboxDescription = document.getElementById('lightbox-description');
+            const lightboxCounter = document.getElementById('lightbox-counter');
+
+            lightboxImage.src = galleryImages[index].src;
+            lightboxImage.alt = galleryImages[index].title;
+            lightboxCaption.textContent = galleryImages[index].title;
+            lightboxDescription.textContent = galleryImages[index].desc;
+            lightboxCounter.textContent = `${index + 1} / ${galleryImages.length}`;
+
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+
+            gsap.fromTo(lightboxImage,
+                { opacity: 0, scale: 0.9 },
+                { opacity: 1, scale: 1, duration: 0.4, ease: 'power2.out' }
+            );
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImage = document.getElementById('lightbox-image');
+
+            gsap.to(lightboxImage, {
+                opacity: 0,
+                scale: 0.9,
+                duration: 0.3,
+                ease: 'power2.in',
+                onComplete: () => {
+                    lightbox.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+            });
+        }
+
+        function navigateLightbox(direction) {
+            currentLightboxIndex = (currentLightboxIndex + direction + galleryImages.length) % galleryImages.length;
+
+            const lightboxImage = document.getElementById('lightbox-image');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+            const lightboxDescription = document.getElementById('lightbox-description');
+            const lightboxCounter = document.getElementById('lightbox-counter');
+
+            gsap.to(lightboxImage, {
+                opacity: 0,
+                x: direction * -50,
+                duration: 0.2,
+                onComplete: () => {
+                    lightboxImage.src = galleryImages[currentLightboxIndex].src;
+                    lightboxCaption.textContent = galleryImages[currentLightboxIndex].title;
+                    lightboxDescription.textContent = galleryImages[currentLightboxIndex].desc;
+                    lightboxCounter.textContent = `${currentLightboxIndex + 1} / ${galleryImages.length}`;
+
+                    gsap.fromTo(lightboxImage,
+                        { opacity: 0, x: direction * 50 },
+                        { opacity: 1, x: 0, duration: 0.3 }
+                    );
+                }
+            });
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            const lightbox = document.getElementById('lightbox');
+            if (lightbox.classList.contains('active')) {
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') navigateLightbox(-1);
+                if (e.key === 'ArrowRight') navigateLightbox(1);
+            }
+        });
+
+        // Comment Form Submission Handler
+        function showCommentSuccess() {
+            const successOverlay = document.getElementById('comment-success');
+            const nameInput = document.getElementById('comment-name').value;
+            const relationInput = document.getElementById('comment-relation').value;
+            const messageInput = document.getElementById('comment-message').value;
+
+            // Hide form and show success using CSS classes
+            successOverlay.classList.remove('opacity-0', 'pointer-events-none');
+            successOverlay.classList.add('opacity-100', 'pointer-events-auto');
+            
+            // Save to localStorage
+            const newReview = {
+                name: nameInput,
+                relation: relationInput || 'Guest',
+                message: messageInput,
+                date: new Date().toLocaleDateString()
+            };
+
+            const existingReviews = JSON.parse(localStorage.getItem('baliphul_reviews')) || [];
+            existingReviews.unshift(newReview); // Add to the top
+            localStorage.setItem('baliphul_reviews', JSON.stringify(existingReviews));
+
+            // Re-render reviews
+            renderReviews();
+        }
+
+        function resetCommentForm() {
+            const form = document.getElementById('comment-form');
+            const successOverlay = document.getElementById('comment-success');
+            
+            form.reset();
+            successOverlay.classList.add('opacity-0', 'pointer-events-none');
+            successOverlay.classList.remove('opacity-100', 'pointer-events-auto');
+        }
+
+        function renderReviews() {
+            const container = document.getElementById('reviews-container');
+            const reviews = JSON.parse(localStorage.getItem('baliphul_reviews')) || [];
+            
+            if (reviews.length === 0) {
+                container.innerHTML = '<p class="text-tribal-cream/50 text-center col-span-2 italic font-cormorant text-lg">Be the first to leave a blessing!</p>';
+                return;
+            }
+
+            container.innerHTML = reviews.map(review => `
+                <div class="bg-tribal-dark border border-tribal-gold/20 rounded-xl p-6 glow-border">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h4 class="font-cinzel text-tribal-gold text-lg">${review.name}</h4>
+                            <p class="font-cormorant text-tribal-cream/50 text-sm italic">${review.relation}</p>
+                        </div>
+                        <span class="text-tribal-cream/40 text-xs">${review.date}</span>
+                    </div>
+                    <p class="font-cormorant text-tribal-cream/80 text-base leading-relaxed">"${review.message}"</p>
+                </div>
+            `).join('');
+        }
+
+        // Initialize reviews on load
+        document.addEventListener('DOMContentLoaded', () => {
+            renderReviews();
+        });
+
+    </script>
+</body>
+
+</html>
